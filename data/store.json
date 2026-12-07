@@ -1,0 +1,2000 @@
+{
+  "categories": [
+    {
+      "id": "cat-vegetables",
+      "name": "Fresh Vegetables",
+      "slug": "fresh-vegetables",
+      "description": "Chemical-free carrots, kohlrabi, leeks, eggplants, and kitchen herbs.",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "cat-fruits",
+      "name": "Fruits",
+      "slug": "fruits",
+      "description": "Tree-ripened passion fruit, physalis, papayas, and small-batch preserves.",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "cat-seedlings",
+      "name": "Seedlings",
+      "slug": "seedlings",
+      "description": "Hardy nursery fruit trees and agroforestry seedlings raised at Airwing.",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "cat-poultry",
+      "name": "Free-Range Poultry",
+      "slug": "free-range-poultry",
+      "description": "Fresh farm eggs, local chickens, and free-range heritage turkeys.",
+      "sortOrder": 4,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-carrots",
+      "name": "Fresh Farm Carrots",
+      "categoryId": "cat-vegetables",
+      "priceMwk": 3000,
+      "unit": "Per kg",
+      "description": "Sweet, crisp carrots harvested fresh from mulched permaculture beds.",
+      "growingNotes": "Grown without synthetic chemicals at Airwing Old Airport, Lilongwe.",
+      "imageUrl": "/assets/aistudio/1795672554029_10cab04a.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "vegetable",
+      "aliases": [
+        "carrot",
+        "root vegetables",
+        "kaloti"
+      ],
+      "orderingConditions": "Harvested fresh for Wednesday delivery or Airwing farm pickup.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-kohlrabi",
+      "name": "Purple & Green Kohlrabi",
+      "categoryId": "cat-vegetables",
+      "priceMwk": 3000,
+      "unit": "Per kg",
+      "description": "Tender purple and green kohlrabi bulbs harvested at peak crunch.",
+      "growingNotes": "Picked the morning of market and Wednesday delivery runs.",
+      "imageUrl": "/assets/aistudio/1795672067788_1abe3687.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": true,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "vegetable",
+      "aliases": [
+        "cabbage turnip",
+        "stem turnip",
+        "purple kohlrabi"
+      ],
+      "orderingConditions": "Picked the morning of market and Wednesday delivery runs.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-eggplants",
+      "name": "Purple & White Eggplants",
+      "categoryId": "cat-vegetables",
+      "priceMwk": 3000,
+      "unit": "Per kg",
+      "description": "Glossy heirloom purple and white aubergines grown in compost-rich beds.",
+      "growingNotes": "Naturally pollinated and mulched for tender texture.",
+      "imageUrl": "/assets/aistudio/1795671861484_0850e69e.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": true,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "vegetable",
+      "aliases": [
+        "aubergine",
+        "brinjal",
+        "magadi",
+        "eggplant"
+      ],
+      "orderingConditions": "Fresh field harvest; included in weekly Lilongwe deliveries.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-parsley",
+      "name": "Fresh Curly Parsley",
+      "categoryId": "cat-vegetables",
+      "priceMwk": 2000,
+      "unit": "Per bundle",
+      "description": "Fragrant, bright green curly parsley tied in generous kitchen bundles.",
+      "growingNotes": "Cut fresh from irrigated herb beds.",
+      "imageUrl": "/assets/aistudio/1795672544065_6b3c6ec3.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "herb",
+      "aliases": [
+        "herbs",
+        "garnish",
+        "curly parsley"
+      ],
+      "orderingConditions": "Cut fresh to order from irrigated herb beds.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-herbs",
+      "name": "Fresh Coriander & Culinary Herbs",
+      "categoryId": "cat-vegetables",
+      "priceMwk": 2000,
+      "unit": "Per bundle",
+      "description": "Aromatic coriander, basil, and fresh garden herbs cut to order.",
+      "growingNotes": "Grown in mixed companion rows alongside vegetables.",
+      "imageUrl": "/assets/aistudio/1795671909610_780356e8.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "herb",
+      "aliases": [
+        "dhania",
+        "cilantro",
+        "basil",
+        "culinary herbs",
+        "coriander"
+      ],
+      "orderingConditions": "Freshly tied bundles harvested for Wednesday boxes and market stalls.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-tree-tomato-jam",
+      "name": "Tree Tomato Jam (Malawi Gourmet)",
+      "categoryId": "cat-fruits",
+      "priceMwk": 15000,
+      "unit": "250 ml jar",
+      "description": "Handcrafted small-batch tree tomato jam produced at Triple F Permaculture.",
+      "growingNotes": "Made from orchard-grown tree tomatoes harvested on the farm.",
+      "imageUrl": "/assets/aistudio/1795671834635_95b73d9d.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "preserve",
+      "aliases": [
+        "tamarillo",
+        "preserves",
+        "jam",
+        "malawi gourmet"
+      ],
+      "orderingConditions": "Sealed 250 ml glass jar; travels well with Wednesday Lilongwe orders.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-physalis",
+      "name": "Physalis (Cape Gooseberries)",
+      "categoryId": "cat-fruits",
+      "priceMwk": 2500,
+      "unit": "150 g punnet",
+      "description": "Sweet-tart golden physalis berries packed fresh in clear punnets.",
+      "growingNotes": "Sun-ripened tickling berries picked by hand.",
+      "imageUrl": "/assets/aistudio/1795672185142_7312606f.jpg",
+      "availability": "seasonal",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": true,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "seasonal",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "fruit",
+      "aliases": [
+        "cape gooseberry",
+        "golden berry",
+        "tickling berry"
+      ],
+      "orderingConditions": "Seasonal orchard harvest packed in 150 g punnets.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-orchard-basket",
+      "name": "Orchard Harvest Mix (Passion Fruit & Papaya)",
+      "categoryId": "cat-fruits",
+      "priceMwk": 5000,
+      "unit": "1 kg selection",
+      "description": "Purple and yellow passion fruits paired with seasonal orchard fruit.",
+      "growingNotes": "Tree-ripened in deeply mulched food-forest rows.",
+      "imageUrl": "/assets/aistudio/1795672593578_ebfe4036.jpg",
+      "availability": "seasonal",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": true,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "seasonal",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "fruit",
+      "aliases": [
+        "passion fruit",
+        "pawpaw",
+        "papaya",
+        "maracuja"
+      ],
+      "orderingConditions": "Seasonal orchard harvest selection; varies slightly by weekly ripeness.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-lemon-seedling",
+      "name": "Citrus Lemon Seedling",
+      "categoryId": "cat-seedlings",
+      "priceMwk": 5000,
+      "unit": "Potted seedling",
+      "description": "Vigorous nursery-grown citrus seedling hardened for Malawian soils.",
+      "growingNotes": "Raised under nursery care at Airwing Old Airport.",
+      "imageUrl": "/assets/aistudio/1795672238411_b2ea177a.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "seedling",
+      "aliases": [
+        "citrus",
+        "lemon tree",
+        "nursery"
+      ],
+      "orderingConditions": "Potted in nursery poly-sleeve; available for Airwing pickup or Wednesday delivery van space permitting.",
+      "onDemand": false,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-mango-seedling",
+      "name": "Mango Seedling",
+      "categoryId": "cat-seedlings",
+      "priceMwk": 6000,
+      "unit": "Potted seedling",
+      "description": "Healthy grafted and nursery-hardened mango tree ready for planting.",
+      "growingNotes": "Ideal for planting pits prepared with composted manure and mulch.",
+      "imageUrl": "/assets/aistudio/1795672663191_6545f78a.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "seedling",
+      "aliases": [
+        "mango tree",
+        "grafted mango",
+        "nursery"
+      ],
+      "orderingConditions": "Potted nursery tree; confirm delivery van capacity for bulk nursery orders.",
+      "onDemand": false,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-papaya-seedling",
+      "name": "Papaya Seedling (Carica papaya)",
+      "categoryId": "cat-seedlings",
+      "priceMwk": 5000,
+      "unit": "Potted seedling",
+      "description": "Fast-growing papaya seedlings germinated from fresh orchard fruit seed.",
+      "growingNotes": "Strong root establishment in poly-sleeve nursery pots.",
+      "imageUrl": "/assets/aistudio/1795672422095_a792332f.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "seedling",
+      "aliases": [
+        "pawpaw seedling",
+        "carica papaya",
+        "nursery"
+      ],
+      "orderingConditions": "Hardy potted nursery seedling; ready for transplanting.",
+      "onDemand": false,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-citrus-trifoliata",
+      "name": "Citrus Rootstock Seedling (Citrus trifoliata)",
+      "categoryId": "cat-seedlings",
+      "priceMwk": 5000,
+      "unit": "Potted seedling",
+      "description": "Resilient trifoliate orange rootstock raised for orchard grafting.",
+      "growingNotes": "Selected for disease tolerance and vigorous root systems.",
+      "imageUrl": "/assets/aistudio/1795672231151_8a49e8ad.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "seedling",
+      "aliases": [
+        "rootstock",
+        "trifoliate orange",
+        "grafting stock"
+      ],
+      "orderingConditions": "Nursery rootstock seedling; Airwing gate collection or Wednesday van.",
+      "onDemand": false,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-acacia-seedling",
+      "name": "Agroforestry Acacia Seedling",
+      "categoryId": "cat-seedlings",
+      "priceMwk": 5000,
+      "unit": "Potted seedling",
+      "description": "Nitrogen-fixing Acacia tree seedling for shade belts and living fences.",
+      "growingNotes": "Proven in Triple F agroforestry rows to enrich farm soil.",
+      "imageUrl": "/assets/aistudio/1795672235361_ade4a39f.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "seedling",
+      "aliases": [
+        "agroforestry",
+        "nitrogen fixer",
+        "shade tree",
+        "living fence"
+      ],
+      "orderingConditions": "Nursery poly-sleeve tree seedling; bulk nursery enquiries welcome.",
+      "onDemand": false,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-eggs-tray",
+      "name": "Fresh Farm Eggs (Large)",
+      "categoryId": "cat-poultry",
+      "priceMwk": 15000,
+      "unit": "Tray of 30 eggs",
+      "description": "Freshly gathered eggs from free-ranging hens raised on natural forage.",
+      "growingNotes": "Collected daily from our open poultry runs.",
+      "imageUrl": "/assets/aistudio/1795672739289_e08efe2b.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": true,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "egg",
+      "aliases": [
+        "mazira",
+        "free range eggs",
+        "tray of 30",
+        "large eggs"
+      ],
+      "orderingConditions": "Packed securely in 30-egg trays for Wednesday route or Airwing pickup.",
+      "onDemand": false,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-local-chicken",
+      "name": "Free-Range Local Chicken (Adult)",
+      "categoryId": "cat-poultry",
+      "priceMwk": 25000,
+      "unit": "Whole bird",
+      "description": "Pasture-raised local chicken foraging freely on orchard grass and greens.",
+      "growingNotes": "Available live or freshly dressed to order for Wednesday delivery.",
+      "imageUrl": "/assets/aistudio/1795672672974_ca5ea720.jpg",
+      "availability": "available",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": false,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "available",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "poultry",
+      "aliases": [
+        "nkhuku",
+        "whole chicken",
+        "village chicken",
+        "free range poultry"
+      ],
+      "orderingConditions": "Supplied on demand (live or freshly dressed) when ordered by Tuesday cutoff.",
+      "onDemand": true,
+      "foodBoxEligible": true,
+      "isNewArrival": false
+    },
+    {
+      "id": "prod-turkey",
+      "name": "Heritage Free-Range Turkey",
+      "categoryId": "cat-poultry",
+      "priceMwk": 20000,
+      "unit": "Per kg (slaughtered)",
+      "description": "Slow-grown free-range heritage turkey raised outdoors in open pasture.",
+      "growingNotes": "Prepared to order; final bird weight confirmed before dispatch.",
+      "imageUrl": "/assets/aistudio/1795672766963_a632e36a.jpg",
+      "availability": "seasonal",
+      "stockQuantity": null,
+      "featured": false,
+      "seasonal": true,
+      "unitCostMwk": null,
+      "published": true,
+      "availabilityHistory": [
+        {
+          "status": "seasonal",
+          "stockQuantity": null,
+          "changedAt": "2026-11-29T17:42:29.902Z",
+          "changedBy": "System Initial Catalogue"
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "productKind": "poultry",
+      "aliases": [
+        "piripiri",
+        "turkey",
+        "heritage poultry",
+        "dressed turkey"
+      ],
+      "orderingConditions": "Available on demand / seasonally; slaughtered weight confirmed prior to dispatch.",
+      "onDemand": true,
+      "foodBoxEligible": false,
+      "isNewArrival": false
+    }
+  ],
+  "harvestEditions": [
+    {
+      "id": "edition-current-initial",
+      "title": "Current Farm Harvest List",
+      "editionCode": "2026-11-29",
+      "status": "active",
+      "publishedAt": "2026-11-29T17:42:29.902Z",
+      "validFrom": "2026-11-29",
+      "validUntil": "",
+      "marketNote": "Available for Wednesday Lilongwe delivery & Airwing farm gate pickup",
+      "orderCutoffNote": "Order until Tuesday 18:00 CAT",
+      "items": [
+        {
+          "productId": "prod-carrots",
+          "productName": "Fresh Farm Carrots",
+          "categoryName": "Fresh Vegetables",
+          "productKind": "vegetable",
+          "unit": "Per kg",
+          "priceMwk": 3000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-kohlrabi",
+          "productName": "Purple & Green Kohlrabi",
+          "categoryName": "Fresh Vegetables",
+          "productKind": "vegetable",
+          "unit": "Per kg",
+          "priceMwk": 3000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-eggplants",
+          "productName": "Purple & White Eggplants",
+          "categoryName": "Fresh Vegetables",
+          "productKind": "vegetable",
+          "unit": "Per kg",
+          "priceMwk": 3000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-parsley",
+          "productName": "Fresh Curly Parsley",
+          "categoryName": "Fresh Vegetables",
+          "productKind": "herb",
+          "unit": "Per bundle",
+          "priceMwk": 2000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-herbs",
+          "productName": "Fresh Coriander & Culinary Herbs",
+          "categoryName": "Fresh Vegetables",
+          "productKind": "herb",
+          "unit": "Per bundle",
+          "priceMwk": 2000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-tree-tomato-jam",
+          "productName": "Tree Tomato Jam (Malawi Gourmet)",
+          "categoryName": "Fruits",
+          "productKind": "preserve",
+          "unit": "250 ml jar",
+          "priceMwk": 15000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-physalis",
+          "productName": "Physalis (Cape Gooseberries)",
+          "categoryName": "Fruits",
+          "productKind": "fruit",
+          "unit": "150 g punnet",
+          "priceMwk": 2500,
+          "availability": "seasonal",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-orchard-basket",
+          "productName": "Orchard Harvest Mix (Passion Fruit & Papaya)",
+          "categoryName": "Fruits",
+          "productKind": "fruit",
+          "unit": "1 kg selection",
+          "priceMwk": 5000,
+          "availability": "seasonal",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-lemon-seedling",
+          "productName": "Citrus Lemon Seedling",
+          "categoryName": "Seedlings",
+          "productKind": "seedling",
+          "unit": "Potted seedling",
+          "priceMwk": 5000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-mango-seedling",
+          "productName": "Mango Seedling",
+          "categoryName": "Seedlings",
+          "productKind": "seedling",
+          "unit": "Potted seedling",
+          "priceMwk": 6000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-papaya-seedling",
+          "productName": "Papaya Seedling (Carica papaya)",
+          "categoryName": "Seedlings",
+          "productKind": "seedling",
+          "unit": "Potted seedling",
+          "priceMwk": 5000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-citrus-trifoliata",
+          "productName": "Citrus Rootstock Seedling (Citrus trifoliata)",
+          "categoryName": "Seedlings",
+          "productKind": "seedling",
+          "unit": "Potted seedling",
+          "priceMwk": 5000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-acacia-seedling",
+          "productName": "Agroforestry Acacia Seedling",
+          "categoryName": "Seedlings",
+          "productKind": "seedling",
+          "unit": "Potted seedling",
+          "priceMwk": 5000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-eggs-tray",
+          "productName": "Fresh Farm Eggs (Large)",
+          "categoryName": "Free-Range Poultry",
+          "productKind": "egg",
+          "unit": "Tray of 30 eggs",
+          "priceMwk": 15000,
+          "availability": "available",
+          "onDemand": false,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-local-chicken",
+          "productName": "Free-Range Local Chicken (Adult)",
+          "categoryName": "Free-Range Poultry",
+          "productKind": "poultry",
+          "unit": "Whole bird",
+          "priceMwk": 25000,
+          "availability": "available",
+          "onDemand": true,
+          "foodBoxEligible": true,
+          "isNewArrival": false
+        },
+        {
+          "productId": "prod-turkey",
+          "productName": "Heritage Free-Range Turkey",
+          "categoryName": "Free-Range Poultry",
+          "productKind": "poultry",
+          "unit": "Per kg (slaughtered)",
+          "priceMwk": 20000,
+          "availability": "seasonal",
+          "onDemand": true,
+          "foodBoxEligible": false,
+          "isNewArrival": false
+        }
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z",
+      "createdBy": "System Harvest Catalogue"
+    }
+  ],
+  "deliveryConfig": {
+    "scheduleSummary": "Order until Tuesday evening for Wednesday deliveries across Lilongwe (Areas 3, 9, 10, 12, 14, 43, and Airwing).",
+    "deliveryDays": [
+      "Wednesday"
+    ],
+    "cutoffDayLabel": "Tuesday",
+    "cutoffHourLocal": 18,
+    "cutoffMinuteLocal": 0,
+    "vehicleDispatched": false,
+    "allowNextCycleQueueing": true,
+    "nextDeliveryDateText": "Next Wednesday Lilongwe run",
+    "dispatchedNotice": "This week’s Wednesday delivery run is underway. New orders will be scheduled for next Wednesday.",
+    "pickupAvailable": true,
+    "pickupLocation": "Triple F Permaculture Farm — Airwing Old Airport, Lilongwe",
+    "pickupFeeMwk": 0,
+    "whatsappNumber": "+265984892224",
+    "areas": [
+      {
+        "id": "area-3",
+        "name": "Area 3",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-9",
+        "name": "Area 9",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-10",
+        "name": "Area 10",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-12",
+        "name": "Area 12",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-14",
+        "name": "Area 14",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-43",
+        "name": "Area 43",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Wednesday route"
+      },
+      {
+        "id": "area-airwing",
+        "name": "Airwing / Old Airport",
+        "feeMwk": 0,
+        "freeDeliveryThresholdMwk": null,
+        "minimumOrderMwk": 0,
+        "active": true,
+        "notes": "Close to farm gate"
+      }
+    ],
+    "updatedAt": "2026-11-29T17:42:29.902Z"
+  },
+  "orders": [],
+  "feedbacks": [],
+  "enquiries": [],
+  "productFollows": [],
+  "intelligenceConfig": {
+    "smartRankingEnabled": true,
+    "basketRecommendationsEnabled": true,
+    "pinnedProductIds": [],
+    "suppressedProductIds": [],
+    "updatedAt": "2026-12-04T08:40:04.503Z"
+  },
+  "campaigns": [
+    {
+      "id": "camp-rainy-planting",
+      "name": "Rainy-Season Tree Planting & Fresh Harvest",
+      "code": "RAINS2026",
+      "seasonTag": "rainy",
+      "active": false,
+      "startDate": "2026-11-29",
+      "endDate": "2027-03-31",
+      "headline": "Plant hardy fruit trees this rainy season alongside weekly farm produce.",
+      "description": "Nursery-raised citrus, mango, and papaya seedlings prepared for Lilongwe gardens.",
+      "featuredProductIds": [
+        "prod-lemon-seedling",
+        "prod-mango-seedling",
+        "prod-papaya-seedling",
+        "prod-tree-tomato-jam"
+      ],
+      "createdAt": "2026-11-29T17:42:29.902Z",
+      "updatedAt": "2026-11-29T17:42:29.902Z"
+    }
+  ],
+  "expenses": [],
+  "analyticsEvents": [
+    {
+      "id": "evt-6b625691-277a-45dc-a108-b1cfd9a7646e",
+      "sessionId": "sess-42hcdlm4eu8-1795974158187",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T17:42:39.884Z"
+    },
+    {
+      "id": "evt-9f037c0b-c8f4-40f8-a0b3-2f217525ecfe",
+      "sessionId": "sess-rr7u8cirvm-1795974354325",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T17:45:55.988Z"
+    },
+    {
+      "id": "evt-b8f36a8c-9724-437e-975d-c0b81803a3c8",
+      "sessionId": "sess-me6y48tiq7i-1795976022011",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:13:42.030Z"
+    },
+    {
+      "id": "evt-0751b209-e221-443d-baac-4c81ca2bd02f",
+      "sessionId": "sess-me6y48tiq7i-1795976022011",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:15:04.800Z"
+    },
+    {
+      "id": "evt-85b8cd74-2124-4bd2-8a84-6a4a93c24e36",
+      "sessionId": "sess-bj37lo9l9ji-1795976142595",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:15:42.600Z"
+    },
+    {
+      "id": "evt-2cb4bafa-5895-467d-945f-19d03a86ad6e",
+      "sessionId": "sess-bj37lo9l9ji-1795976142595",
+      "eventType": "add_to_cart",
+      "productId": "prod-lemon-seedling",
+      "categoryId": "cat-seedlings",
+      "createdAt": "2026-11-29T18:15:45.370Z"
+    },
+    {
+      "id": "evt-95c9d94c-e706-4daa-88cb-38c3518029b2",
+      "sessionId": "sess-38i6u0l3vwg-1795978064517",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:47:44.579Z"
+    },
+    {
+      "id": "evt-df99f019-4077-4b5d-b580-15820247c444",
+      "sessionId": "sess-p5xnx74zk2k-1795978132102",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:48:52.139Z"
+    },
+    {
+      "id": "evt-82642bea-c35b-4435-9f37-20edaf972244",
+      "sessionId": "sess-raqiyy259qi-1795978165957",
+      "eventType": "visit",
+      "createdAt": "2026-11-29T18:49:25.963Z"
+    },
+    {
+      "id": "evt-9dce9208-f6cc-4eb3-844f-b9a289ffe544",
+      "sessionId": "sess-raqiyy259qi-1795978165957",
+      "eventType": "add_to_cart",
+      "productId": "prod-carrots",
+      "categoryId": "cat-vegetables",
+      "createdAt": "2026-11-29T18:49:30.176Z"
+    },
+    {
+      "id": "evt-1147008f-30b4-4670-9822-7c378515210b",
+      "sessionId": "sess-raqiyy259qi-1795978165957",
+      "eventType": "add_to_cart",
+      "productId": "prod-kohlrabi",
+      "categoryId": "cat-vegetables",
+      "createdAt": "2026-11-29T18:49:30.178Z"
+    },
+    {
+      "id": "evt-0b4f1826-e4df-4251-ae8d-7ca92da9b2e5",
+      "sessionId": "sess-w4u4l4marg-1796029515548",
+      "eventType": "visit",
+      "createdAt": "2026-11-30T09:05:16.205Z"
+    },
+    {
+      "id": "evt-afc22ab0-cf77-432b-bbb9-61d4fee53748",
+      "sessionId": "sess-w4u4l4marg-1796029515548",
+      "eventType": "visit",
+      "createdAt": "2026-11-30T09:10:42.867Z"
+    },
+    {
+      "id": "evt-43b03f2c-6b6f-4ad8-9289-a4605f2f5a08",
+      "sessionId": "sess-w4u4l4marg-1796029515548",
+      "eventType": "visit",
+      "createdAt": "2026-11-30T09:13:16.908Z"
+    },
+    {
+      "id": "evt-73fe1096-2ac5-4f6c-aa83-f5e8edd803d0",
+      "sessionId": "sess-42rvishhbx4-1796373625135",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-04T08:40:25.173Z"
+    },
+    {
+      "id": "evt-f9e6622a-141c-4920-be25-01768633cbac",
+      "sessionId": "sess-h4yq5voal9e-1796373628448",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-04T08:40:28.452Z"
+    },
+    {
+      "id": "evt-d74302fa-a735-4fea-af35-c89b20d2f88d",
+      "sessionId": "sess-h4yq5voal9e-1796373628448",
+      "eventType": "add_to_cart",
+      "productId": "prod-lemon-seedling",
+      "categoryId": "cat-seedlings",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-04T08:40:47.803Z"
+    },
+    {
+      "id": "evt-d78e2269-720e-4d9f-a067-e733cfcbae65",
+      "sessionId": "sess-i2k3paid57e-1796373726897",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-04T08:42:06.916Z"
+    },
+    {
+      "id": "evt-def5982d-f8f8-4943-800c-a2509262782c",
+      "sessionId": "sess-i2k3paid57e-1796373726897",
+      "eventType": "add_to_cart",
+      "productId": "prod-lemon-seedling",
+      "categoryId": "cat-seedlings",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-04T08:42:12.712Z"
+    },
+    {
+      "id": "evt-947289ff-dc06-40d5-979f-3c33303717cc",
+      "sessionId": "sess-ut4w5td5ur-1796546842365",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:22.402Z"
+    },
+    {
+      "id": "evt-1c5b9574-692c-497b-99ef-f5bbf0fd3633",
+      "sessionId": "sess-fgw31gj7u5v-1796546844969",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:24.975Z"
+    },
+    {
+      "id": "evt-3ce8998c-e8fb-403b-9f4c-4c09b60cb27c",
+      "sessionId": "sess-xlx8vzkbjqs-1796546847250",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:27.252Z"
+    },
+    {
+      "id": "evt-84be1be8-e0cf-410d-ac55-04e55b3a00a9",
+      "sessionId": "sess-4ty7fofkct5-1796546849662",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:29.666Z"
+    },
+    {
+      "id": "evt-df0189d7-5ecd-4584-bf95-fdee078eea42",
+      "sessionId": "sess-akeudhqlade-1796546852044",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:32.049Z"
+    },
+    {
+      "id": "evt-a7b453a0-d759-487f-8ad9-cc392c02e577",
+      "sessionId": "sess-eibog741pza-1796546854446",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:34.459Z"
+    },
+    {
+      "id": "evt-0f954617-a53c-4437-aec2-00658a76292c",
+      "sessionId": "sess-cprjyibullc-1796546856868",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:36.873Z"
+    },
+    {
+      "id": "evt-19e79286-144f-4b46-b638-d87dfc3c95fb",
+      "sessionId": "sess-cprjyibullc-1796546856868",
+      "eventType": "add_to_cart",
+      "productId": "prod-lemon-seedling",
+      "categoryId": "cat-seedlings",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:38.683Z"
+    },
+    {
+      "id": "evt-35829a79-59ba-4891-8b3a-8795a2a41736",
+      "sessionId": "sess-s1bs0e4a87-1796546864960",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:47:44.965Z"
+    },
+    {
+      "id": "evt-c4d82476-61b8-4b7e-a11b-a3e108d0083a",
+      "sessionId": "sess-qvh4nl6v0y-1796546930656",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:48:50.659Z"
+    },
+    {
+      "id": "evt-7abd33bb-14d3-4d44-95c6-97f08d3c216c",
+      "sessionId": "sess-cusos3b3le-1796546960882",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:20.919Z"
+    },
+    {
+      "id": "evt-9134501f-626f-4da9-984d-f2317632b2f4",
+      "sessionId": "sess-jp0fczc7f99-1796546963286",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:23.290Z"
+    },
+    {
+      "id": "evt-1daa5b3e-7d65-4d38-9ed0-c809d92d06c0",
+      "sessionId": "sess-4xery4yje2n-1796546965460",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:25.471Z"
+    },
+    {
+      "id": "evt-2b47d50e-75a5-4f07-bd5f-3707025bd687",
+      "sessionId": "sess-zntvbc23z3r-1796546967859",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:27.874Z"
+    },
+    {
+      "id": "evt-f6f9c7b7-8e94-42fc-a6bc-c624a016b308",
+      "sessionId": "sess-o03k9gurgc-1796546970151",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:30.153Z"
+    },
+    {
+      "id": "evt-43ddad61-9b59-43d4-a786-d8b9f6641f98",
+      "sessionId": "sess-gy5899pois-1796546972472",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:32.489Z"
+    },
+    {
+      "id": "evt-9e9f9898-0f7e-45ff-bc54-6fae06611f1a",
+      "sessionId": "sess-f9408lmlri9-1796546974974",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:34.978Z"
+    },
+    {
+      "id": "evt-155ae382-dc04-43bb-8836-9154f104f125",
+      "sessionId": "sess-f9408lmlri9-1796546974974",
+      "eventType": "add_to_cart",
+      "productId": "prod-lemon-seedling",
+      "categoryId": "cat-seedlings",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:36.652Z"
+    },
+    {
+      "id": "evt-fc75d0a7-a029-4b02-9ad3-bd5332e891d1",
+      "sessionId": "sess-57yoozavjgh-1796546982779",
+      "eventType": "visit",
+      "sourceChannel": "direct",
+      "createdAt": "2026-12-06T08:49:42.783Z"
+    },
+    {
+      "id": "evt-e94c739a-e243-4072-b072-410fb0c1ba31",
+      "sessionId": "sess-45qyb0xeps6-1796633557756",
+      "eventType": "visit",
+      "sourceChannel": "aistudio.google.com",
+      "createdAt": "2026-12-07T09:12:06.425Z"
+    }
+  ],
+  "auditLogs": [],
+  "adminUsers": [
+    {
+      "id": "usr-ueli-manager",
+      "name": "Ueli Müller",
+      "email": "ueli@triplefpermaculture.mw",
+      "role": "manager",
+      "active": true,
+      "passwordHash": "923d0de0a2099a5cab0ad0dfca25867c0faea6ac2ef78826a2b983d89d4184a7d7494c13253887443454da9419e0e8a53f467df15228b7a6c161748e7f02002c",
+      "passwordSalt": "b6585558abd7163922737c2f14407df6",
+      "createdAt": "2026-12-06T08:26:46.459Z",
+      "lastLoginAt": null
+    }
+  ],
+  "siteContent": {
+    "heroTitle": "Fresh From The Farm.",
+    "heroSubtitle": "Discover fresh seasonal produce, quality seedlings and free-range poultry directly from Triple F Permaculture.",
+    "heroPhilosophy": "We don’t earn money by doing useful things. We do useful things to earn money.",
+    "growerSectionIntro": "Questions about bulk seedlings, wholesale produce, or working with Triple F Permaculture? Send a message directly to our farm team in Lilongwe.",
+    "updatedAt": "2026-11-29T17:42:29.902Z"
+  },
+  "orderSequence": 0,
+  "customerConsents": [],
+  "outreachLogs": [],
+  "documentImports": [],
+  "growerSubmissions": [],
+  "pulseActionStates": {},
+  "ownerSecurity": {
+    "masterCodeHash": "33d9c08a9c324096201810aab92f99836496dbb71cf7020a93888740410225d6fe1aa146de185a82f1f35ceb8fdf62a41ef7034f0c480a847884d6aae87e98e1",
+    "masterCodeSalt": "af31e67efc277ae05e5316b723e3858d",
+    "masterCodeVersion": 1,
+    "masterCodeUpdatedAt": "2026-12-06T08:26:46.459Z",
+    "masterCodeUpdatedBy": "System Initialization",
+    "ownerName": "Triple F Owner",
+    "ownerEmail": "owner@triplefpermaculture.mw",
+    "ownerSettings": {
+      "sessionTimeoutHours": 12,
+      "requireConfirmOnInboxApply": true,
+      "allowDemoDatasetToggle": true
+    }
+  },
+  "adminSessions": [],
+  "featureFlags": {
+    "smartRanking": true,
+    "basketRecommendations": true,
+    "growthEngine": true,
+    "experiments": true,
+    "farmBoxBuilder": true,
+    "productFollows": true,
+    "openMeteoWeather": true,
+    "geminiAnalyst": true,
+    "inboxIngest": true,
+    "outreach": true,
+    "readOnlyMode": false,
+    "updatedAt": "2026-12-06T08:46:16.361Z",
+    "updatedBy": "System Initialization",
+    "version": 1
+  },
+  "configHistory": [],
+  "maintenanceConfig": {
+    "enabled": false,
+    "mode": "scheduled",
+    "message": "Triple F Permaculture Farm Shop is undergoing brief scheduled maintenance. Fresh harvest orders can still be arranged via WhatsApp or via our main farm website.",
+    "expectedReturnAt": "",
+    "autoClearAt": "",
+    "updatedAt": "2026-12-06T08:46:16.361Z",
+    "updatedBy": "System Initialization"
+  },
+  "backupPolicy": {
+    "retentionCount": 15,
+    "maxBackupAgeHours": 24,
+    "storageSoftLimitMb": 50
+  },
+  "backupRecords": [
+    {
+      "id": "bak-e28fcaaa-116c-42c1-b62f-c58efec00bf3",
+      "fileName": "triplef-backup-2026-12-07T08-52-48-144Z-b47ab8.json",
+      "createdAt": "2026-12-07T08:52:48.144Z",
+      "reason": "Scheduled automated backup",
+      "createdBy": "Scheduler (backup_snapshot)",
+      "sizeBytes": 65254,
+      "checksumSha256": "c7bb600d5eeb342ec8fdbd9af7f26b3eb5ae15c281fdd155d54c82f937780279",
+      "recordCounts": {
+        "products": 16,
+        "orders": 0,
+        "enquiries": 0,
+        "users": 1
+      },
+      "integrityStatus": "valid",
+      "lastVerifiedAt": "2026-12-07T08:52:48.147Z",
+      "lastRestoreTestAt": "2026-12-07T08:52:48.148Z",
+      "lastRestoreTestStatus": "passed"
+    },
+    {
+      "id": "bak-bb408fac-c456-424c-a684-38d36cec50da",
+      "fileName": "triplef-backup-2026-12-06T08-46-17-424Z-477b9e.json",
+      "createdAt": "2026-12-06T08:46:17.424Z",
+      "reason": "Scheduled automated backup",
+      "createdBy": "Scheduler (backup_snapshot)",
+      "sizeBytes": 59021,
+      "checksumSha256": "180c6e02ce469cbd112a24bce32254b63dca321b310ba5a10bcc0cee38518668",
+      "recordCounts": {
+        "products": 16,
+        "orders": 0,
+        "enquiries": 0,
+        "users": 1
+      },
+      "integrityStatus": "valid",
+      "lastVerifiedAt": "2026-12-06T08:46:17.427Z",
+      "lastRestoreTestAt": "2026-12-06T08:46:17.428Z",
+      "lastRestoreTestStatus": "passed"
+    }
+  ],
+  "operatorAlerts": [],
+  "alertNotificationConfig": {
+    "recipients": [],
+    "cooldownMinutes": 30,
+    "emailEnabled": false,
+    "whatsappEnabled": false,
+    "updatedAt": "2026-12-06T08:46:16.361Z"
+  },
+  "systemErrorLogs": [],
+  "incidents": [],
+  "operatorTasks": [],
+  "releases": [
+    {
+      "id": "rel-baseline-2026-12",
+      "version": "2.5.0-operator",
+      "title": "Triple F Super-Pro Operator Edition Upgrade",
+      "changeNotes": "Mobile-first UX labels, THE ROOM operator headquarters, verified backup & restore pipeline, shared experiment & growth engine, algorithm backtesting, and branded 1200x630 Open Graph previews.",
+      "environment": "production",
+      "gates": {
+        "testsPassed": true,
+        "typecheckPassed": true,
+        "buildPassed": true,
+        "backupVerified": true
+      },
+      "preparedBy": "Platform Operator",
+      "approvedBy": "Triple F Owner / Operator",
+      "deployedAt": "2026-12-06T08:46:16.361Z",
+      "rolledBackAt": null,
+      "createdAt": "2026-12-06T08:46:16.361Z"
+    }
+  ],
+  "schedulerJobs": [
+    {
+      "jobId": "backup_snapshot",
+      "name": "Automated Timestamped Backup",
+      "scheduleLabel": "Every 12 hours",
+      "intervalMinutes": 720,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.144Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.144Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Created verified snapshot triplef-backup-2026-12-07T08-52-48-144Z-b47ab8.json (64 KB).",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "backup_verify",
+      "name": "Staging Backup Restore Verification",
+      "scheduleLabel": "Every 24 hours",
+      "intervalMinutes": 1440,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.145Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.145Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Staging restore verified for triplef-backup-2026-12-07T08-52-48-144Z-b47ab8.json (0 orders).",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "daily_briefing",
+      "name": "Daily Farm Operations & Sales Briefing",
+      "scheduleLabel": "Every 24 hours",
+      "intervalMinutes": 1440,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Briefing computed over 0 verified non-cancelled orders & 0 enquiries.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "post_delivery_reviews",
+      "name": "Post-Delivery Review Queue (3-Day Delay, Complaint Guard)",
+      "scheduleLabel": "Every 6 hours",
+      "intervalMinutes": 360,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Evaluated delivered orders — 0 queued/ready, 0 suppressed by complaint/opt-out guard.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "reorder_scan",
+      "name": "Reorder Opportunity & Pre-Lapse Scan",
+      "scheduleLabel": "Every 12 hours",
+      "intervalMinutes": 720,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Scanned 0 customers; 0 repeat customer(s) eligible for cadence check.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "stock_demand_check",
+      "name": "Stock Scarcity & Demand Monitoring",
+      "scheduleLabel": "Every 6 hours",
+      "intervalMinutes": 360,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Scanned 16 products: 0 verified low-stock, 0 out-of-stock.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "campaign_eval",
+      "name": "Campaign, Expiry & Experiment Guardrail Check",
+      "scheduleLabel": "Every 6 hours",
+      "intervalMinutes": 360,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Checked 1 campaign(s), expired 0 past endDate.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "loyalty_expiry",
+      "name": "Loyalty Points Expiry Maintenance",
+      "scheduleLabel": "Every 24 hours",
+      "intervalMinutes": 1440,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Checked 0 loyalty entries; 0 expired entry(ies) processed idempotently.",
+      "lastError": null,
+      "runsCount": 2
+    },
+    {
+      "jobId": "nightly_health",
+      "name": "Nightly Store Integrity, Storage & Retention Check",
+      "scheduleLabel": "Every 24 hours",
+      "intervalMinutes": 1440,
+      "enabled": true,
+      "lastRunAt": "2026-12-07T08:52:48.149Z",
+      "lastSuccessAt": "2026-12-07T08:52:48.149Z",
+      "lastStatus": "ok",
+      "consecutiveFailures": 0,
+      "maxRetries": 3,
+      "lastSummary": "Health scan complete: 254.6 KB used, 0 active check(s).",
+      "lastError": null,
+      "runsCount": 2
+    }
+  ],
+  "algorithmConfigs": {},
+  "algorithmConfigHistory": [],
+  "growthModules": [
+    {
+      "moduleId": "ACQ-01",
+      "family": "ACQ",
+      "name": "Local Popularity Indicator",
+      "description": "Shows corridor popularity only from >= 5 real recent zone orders; labels national fallback explicitly.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Minimum 5 zone orders required before local badge renders",
+      "config": {
+        "minZoneOrders": 5,
+        "lookbackDays": 30
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "ACQ-02",
+      "family": "ACQ",
+      "name": "Agronomic Urgency Messaging",
+      "description": "Displays seasonal crop stage and Lilongwe planting-window relevance backed by calendar and weather.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Grounded strictly to Malawi rainy/cool/dry seasons and Open-Meteo",
+      "config": {
+        "showPlantingContext": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "ACQ-03",
+      "family": "ACQ",
+      "name": "Asymmetric Referral Rewards",
+      "description": "Unique referral codes with abuse validation and configurable referrer/referee MWK rewards.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Validated server-side; self-referral blocked",
+      "config": {
+        "referrerRewardMwk": 2000,
+        "refereeRewardMwk": 1500,
+        "maxUsesPerCode": 20
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "ACQ-04",
+      "family": "ACQ",
+      "name": "Post-Delivery Review Request",
+      "description": "Queues review requests 3 days after confirmed delivery; suppressed on complaints or opt-out.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Requires confirmed deliveredAt + zero unresolved complaints",
+      "config": {
+        "delayDays": 3
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "ACQ-05",
+      "family": "ACQ",
+      "name": "Contact-Graph Invitations",
+      "description": "Voluntary post-order shareable referral link & WhatsApp invite (no address book uploads).",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Explicit customer tap only; zero contact harvesting",
+      "config": {
+        "sharePromptAfterFirstOrder": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CAT-01",
+      "family": "CAT",
+      "name": "Anchored Tier Architecture",
+      "description": "Presents real configured bundle tiers alongside single-unit farm products.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Uses only published products and real MWK prices",
+      "config": {
+        "bundleDiscountPct": 0
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CAT-02",
+      "family": "CAT",
+      "name": "Default Quantity Prefill",
+      "description": "Suggests editable median historical quantity only when customer/product history supports it.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Requires >= 3 prior non-cancelled orders for item",
+      "config": {
+        "minOrdersHistory": 3
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CAT-03",
+      "family": "CAT",
+      "name": "Bundle-First Presentation",
+      "description": "Surfaces eligible Food Box & starter selections without hiding individual items.",
+      "enabled": false,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Optional presentation layout controlled by admin/experiment",
+      "config": {
+        "prioritizeBundles": false
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CAT-04",
+      "family": "CAT",
+      "name": "Transparent Segment Commercial Rules",
+      "description": "Documents visible zone or wholesale notes publicly; forbids covert device/wealth pricing.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Public transparent rules only",
+      "config": {
+        "forbidHiddenPricing": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CAT-05",
+      "family": "CAT",
+      "name": "Commercial Relevance Blending",
+      "description": "Ranks catalogue by truthful availability, freshness, demand, and admin curation.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Availability always overrides margin priority",
+      "config": {
+        "availabilityWeight": 1
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CHK-01",
+      "family": "CHK",
+      "name": "Delivery Threshold Progress",
+      "description": "Disabled while Triple F offers unconditional Free Lilongwe Delivery (MWK 0).",
+      "enabled": false,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Locked off unless business explicitly configures a threshold > 0",
+      "config": {
+        "freeDeliveryLocked": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CHK-02",
+      "family": "CHK",
+      "name": "Post-Add Recommendation",
+      "description": "Suggests complementary pairings after basket additions without pre-selecting or auto-adding.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Requires >= 1 basket item; never pre-checked",
+      "config": {
+        "maxItems": 2
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "CHK-03",
+      "family": "CHK",
+      "name": "Loyalty Gift Ladder",
+      "description": "Shows transparent loyalty tiers based on verified delivered orders.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Zero hidden conditions; configurable milestones",
+      "config": {
+        "milestoneOrders": 5,
+        "milestoneLabel": "Complimentary Herb Bundle"
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "URG-01",
+      "family": "URG",
+      "name": "Time-Boxed Promotion",
+      "description": "Runs active campaigns strictly between server startDate and endDate timestamps.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Server clock enforced; auto-expires cleanly",
+      "config": {
+        "enforceServerClock": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "URG-02",
+      "family": "URG",
+      "name": "Real Stock Scarcity",
+      "description": "Displays Limited Stock badge strictly when verified stockQuantity > 0 and <= threshold.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Never fabricates scarcity on null/unlimited stock",
+      "config": {
+        "lowStockThreshold": 5
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "URG-03",
+      "family": "URG",
+      "name": "Substitution Path",
+      "description": "Offers relevant in-stock alternatives or request-to-source path when an item is unavailable.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Customer explicitly confirms substitution or enquiry",
+      "config": {
+        "maxAlternatives": 3
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-01",
+      "family": "RET",
+      "name": "Pre-Lapse Retention Offer",
+      "description": "Identifies customers past 1.5x reorder cadence with explicit holdout group tracking.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Requires >= 2 completed orders per customer",
+      "config": {
+        "hazardMultiplier": 1.5
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-02",
+      "family": "RET",
+      "name": "Loyalty Points and Expiry",
+      "description": "Transparent MWK-based point balances with explicit 180-day expiry tracking.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Points accrue on delivered/paid orders only",
+      "config": {
+        "pointsPer1000Mwk": 1,
+        "expiryDays": 180
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-03",
+      "family": "RET",
+      "name": "Decline Copy Optimisation",
+      "description": "Respectful basket/enquiry decline wording with experiment attribution (never shames).",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Respectful plain language only",
+      "config": {
+        "allowShamingCopy": false
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-04",
+      "family": "RET",
+      "name": "Seasonal Re-Engagement",
+      "description": "Opt-in seasonal reminders matching past categories and waitlist alerts.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Requires verified marketingOptIn = true",
+      "config": {
+        "requireMarketingConsent": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-05",
+      "family": "RET",
+      "name": "Cash-Flow-Aligned Campaigns",
+      "description": "Schedules farm harvest highlights around Lilongwe planting & harvest seasons.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Never infers personal financial status",
+      "config": {
+        "scheduleMode": "harvest_calendar"
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-06",
+      "family": "RET",
+      "name": "Auto-Replenishment",
+      "description": "Explicit opt-in recurring basket cadence preference with one-tap pause/cancel.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Never checked or enabled by default",
+      "config": {
+        "defaultOptIn": false
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "RET-07",
+      "family": "RET",
+      "name": "Retention Before Cancellation",
+      "description": "Offers pause, skip, or frequency reduction alongside unobstructed immediate cancellation.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Cancellation always completes on single confirmation",
+      "config": {
+        "singleClickCancelAllowed": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "GEO-01",
+      "family": "GEO",
+      "name": "Consent-Aware Proximity",
+      "description": "Uses coarse Lilongwe delivery areas without requesting invasive GPS tracking.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Area selector only; zero covert location capture",
+      "config": {
+        "mode": "coarse_zone"
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    },
+    {
+      "moduleId": "GEO-02",
+      "family": "GEO",
+      "name": "Delivery-Zone Rules",
+      "description": "Preserves MWK 0 Lilongwe delivery upfront and shows all terms before checkout.",
+      "enabled": true,
+      "killSwitchTripped": false,
+      "holdoutPct": 10,
+      "frequencyCapPerSession": 2,
+      "dailyCapPerCustomer": 1,
+      "dataGateNote": "Upfront MWK 0 guarantee displayed before details step",
+      "config": {
+        "upfrontDisplay": true
+      },
+      "updatedAt": "2026-12-06T08:46:16.361Z",
+      "updatedBy": "System Initialization"
+    }
+  ],
+  "experiments": [],
+  "experimentEvents": [],
+  "referralRecords": [],
+  "replenishmentPreferences": [],
+  "loyaltyEntries": [],
+  "loyaltyRules": {
+    "enabled": true,
+    "pointsPer1000Mwk": 1,
+    "pointValueMwk": 50,
+    "expiryDays": 180,
+    "minRedeemPoints": 20
+  },
+  "serviceContract": {
+    "clientName": "Triple F Permaculture Ltd.",
+    "operatorName": "Contracted Platform Operator",
+    "servicePeriodStart": "2026-12-06",
+    "servicePeriodEnd": "",
+    "monthlyRetainerLabel": "Configurable per written agreement",
+    "responseSlaLabel": "Configurable per written agreement",
+    "includedWorkAllowanceLabel": "Configurable per written agreement",
+    "paymentTermsLabel": "Configurable per written agreement",
+    "nextRenewalReminderDate": "",
+    "agreementStatus": "draft_unconfigured",
+    "updatedAt": "2026-12-06T08:46:16.361Z"
+  },
+  "uptimeHeartbeats": [
+    {
+      "timestamp": "2026-12-07T09:07:48.152Z",
+      "ok": true,
+      "latencyMs": 1
+    },
+    {
+      "timestamp": "2026-12-07T09:02:48.152Z",
+      "ok": true,
+      "latencyMs": 1
+    },
+    {
+      "timestamp": "2026-12-07T08:57:48.152Z",
+      "ok": true,
+      "latencyMs": 1
+    },
+    {
+      "timestamp": "2026-12-07T08:52:48.144Z",
+      "ok": true,
+      "latencyMs": 1,
+      "note": "server_boot"
+    },
+    {
+      "timestamp": "2026-12-06T08:49:06.914Z",
+      "ok": true,
+      "latencyMs": 1,
+      "note": "server_boot"
+    },
+    {
+      "timestamp": "2026-12-06T08:46:17.424Z",
+      "ok": true,
+      "latencyMs": 1,
+      "note": "server_boot"
+    }
+  ],
+  "reviewQueue": []
+}

@@ -1,0 +1,710 @@
+TRIPLE F PERMACULTURE
+MASTER PLATFORM UPGRADE DIRECTIVE
+SUPER-PRO OPERATOR EDITION — DECEMBER 2026
+
+ROLE AND MISSION
+
+You are acting as a principal product architect, senior full-stack engineer, UX director, reliability engineer, data analyst and technical operations lead.
+
+Your task is to inspect and upgrade the EXISTING Triple F Permaculture platform into a polished, commercially valuable, mobile-first farm-commerce and business-intelligence system.
+
+This is an implementation directive, not a request for a mock-up, concept, redesign-only exercise or list of suggestions. Work against the actual project files. Preserve working functionality. Implement, test, document and report what genuinely changed.
+
+The goal:
+1. Make the customer experience extremely simple and attractive.
+2. Give Triple F staff a straightforward business workspace with almost no technical complexity.
+3. Give the authorised platform owner/operator a powerful, discreet technical headquarters called THE ROOM.
+4. Make the platform reliable, observable, maintainable and commercially valuable.
+5. Establish a legitimate recurring maintenance and improvement workflow so the platform can be operated as managed digital infrastructure rather than repeatedly resold as a new website.
+
+NON-NEGOTIABLE PROJECT RULES
+
+- First inspect the complete existing project and map its architecture, routes, components, data model, authentication, persistence, integrations, tests and deployment assumptions.
+- The current project has been audited as a React/Vite frontend with an Express/TypeScript backend and JSON-file persistence (including data/store.json). Verify this against the files before changing anything.
+- Do NOT migrate to Firebase, introduce an unnecessary database, replace the stack, or add paid infrastructure merely for convenience.
+- Do NOT rewrite working systems from scratch.
+- Do NOT remove existing features because they are inconvenient to understand.
+- Preserve existing routes, data, product records, orders, customer records, authentication, WhatsApp ordering, delivery behaviour and working admin functions.
+- Preserve the existing Triple F green brand identity, logo and visual language. Improve and complement them; do not invent a new brand.
+- Keep the original public landing page at triplefpermaculture.mw/index.php working. The enhanced platform should be accessible from it through a clear “Explore more” / “Shop” pathway. Do not break or silently replace the existing landing page.
+- Triple F sells plants, plant products and animal products. Some products may not be in stock but can be requested, produced or sourced. Represent this truthfully.
+- Free delivery is a key selling point. Do not introduce delivery fees or thresholds unless the business has explicitly configured and approved them. Make free delivery conspicuous and consistent.
+- WhatsApp is the primary order channel. The basket must create a clear WhatsApp order message containing the selected products, quantities, customer details and delivery information. Do not claim an order has been submitted until the handoff actually occurs.
+- Ueli is the business owner/super administrator for farm operations. The contracted platform owner/operator has the technical authority agreed with the business. Implement the agreed separation of duties with explicit roles and auditability.
+- Never hardcode secret passcodes, API keys, session secrets or credentials in frontend code, source maps, public JSON, prompts shipped to the browser or Git-tracked configuration.
+- Use environment variables and secure server-side authentication. Hash credentials appropriately. Do not expose secrets through logs or error responses.
+- Never invent business facts, stock, prices, customer counts, sales, ratings, testimonials, delivery promises, forecasts or algorithm results.
+- No fake demo metrics in production. If data is insufficient, display “Not enough data yet” and explain what evidence is needed.
+- Avoid unnecessary paid APIs and recurring third-party costs. Prefer deterministic local algorithms and existing infrastructure. Make optional integrations clearly optional and cost-aware.
+- Do not claim an integration exists unless it is implemented and tested.
+- Before destructive changes, create a recoverable backup and explain the migration.
+- Keep the platform usable on low-to-mid-range Android phones and ordinary mobile data connections.
+
+PHASE 1 — BASELINE AUDIT AND SAFETY
+
+Before implementation:
+1. Inspect the project tree and package scripts.
+2. Identify the frontend entry points, routing, global styles, assets and design system.
+3. Identify backend routes, authentication middleware, session handling, persistence and scheduled jobs.
+4. Inspect the current admin experience and determine whether it is already integrated into the main application.
+5. Inspect every existing algorithm registry entry and its actual implementation.
+6. Inspect WhatsApp order generation and free-delivery logic.
+7. Inspect the loading/intro component and why it may not appear on repeat visits.
+8. Inspect SEO metadata, Open Graph tags, Twitter/X card metadata, favicon and public asset paths.
+9. Run existing tests, type checks, lint and production build before editing. Record baseline failures separately.
+10. Create a concise architecture map and a list of risks.
+
+Do not state that something is fixed merely because a component or function exists. Verify its real runtime behaviour.
+
+PHASE 2 — CUSTOMER EXPERIENCE: MOBILE FIRST
+
+The customer experience is the highest priority. Most customers will use phones.
+
+Design principles:
+- One clear primary action per screen.
+- Plain language suitable for everyday customers in Malawi.
+- Large readable product names, prices and buttons.
+- Fast page loading and restrained animation.
+- Strong visual hierarchy and generous spacing.
+- Use real farm/product photography already supplied by the project.
+- Keep the existing green palette and logo. Refine contrast, shades, typography, spacing and imagery without changing the identity.
+- Do not overcrowd screens with cards, badges, paragraphs, technical labels or unnecessary menus.
+- Do not make the mobile version a squeezed desktop layout.
+
+Test at widths 320, 360, 375, 390 and 430 pixels. No horizontal scrolling, clipped controls, overlapping text or inaccessible actions.
+
+Use simple customer-facing labels:
+- Catalogue → Shop Products
+- Checkout → Place Your Order
+- Availability → In Stock
+- On Demand → Available on Request
+- Order Lookup → Check My Order
+- Product Recommendations → You May Also Like
+- Seasonal Waitlist → Notify Me When Available
+- Delivery Fulfilment → Delivery Progress
+- Farm Box Builder → Build Your Own Farm Box
+
+Customer navigation should remain simple, ideally:
+Home | Shop | My Orders | Basket
+
+Product catalogue:
+- Make product photography, name, price and availability immediately understandable.
+- Distinguish “In Stock”, “Available on Request” and “Currently Unavailable”.
+- Allow customers to request products not currently stocked.
+- Never show fake stock urgency or invented quantities.
+- Make categories and search easy to use.
+- Improve Chichewa-aware and typo-tolerant search only where supported by real product data and verified synonyms.
+- Use useful product recommendations, not random upselling.
+- Make the floating mobile basket visible and easy to reach after scrolling.
+- Preserve quantity editing and basket persistence where currently supported.
+
+Basket and WhatsApp order flow:
+- Keep the order process short.
+- Clearly show selected products, quantities, subtotal if applicable and delivery information.
+- Reinforce free delivery only in the terms and geography actually approved by the business.
+- Make the WhatsApp handoff reliable on Android.
+- Encode the message safely and handle missing customer details gracefully.
+- Provide a fallback contact/order path if WhatsApp cannot open.
+- Do not silently discard basket contents.
+- Do not claim that a WhatsApp message was delivered or an order confirmed unless the system has evidence.
+- Make the final action obvious and accessible.
+
+Loading / entry experience:
+- Create a short, memorable botanical entry animation using the official Triple F logo.
+- Keep it elegant, not theatrical or slow.
+- Show it on first visit and provide a replay option in THE ROOM for testing.
+- Do not let session storage or reduced-motion settings accidentally make the intro impossible to preview.
+- Respect reduced-motion preferences with a restrained static alternative.
+- Never block customers from accessing the site for an unnecessary animation.
+- Do not fabricate or redraw the official logo if an authentic asset exists.
+
+PHASE 3 — VISUAL QUALITY AND BRAND PRESENTATION
+
+Elevate the existing interface to a premium, trustworthy farm-commerce experience:
+- Preserve the current brand greens and existing logo.
+- Use high-quality real imagery, thoughtful cropping and consistent image ratios.
+- Establish consistent spacing, typography, button sizes, card treatment and responsive behaviour.
+- Use animation to clarify state changes and add polish, not as decoration everywhere.
+- Provide clear loading, empty, error, success and offline states.
+- Avoid generic AI-generated dashboard clutter.
+- Avoid excessive gradients, glassmorphism, neon, tiny text and arbitrary icon decoration.
+- Keep the customer interface warm, local, inviting and trustworthy.
+- The admin interface should be clean, calm and easy for non-technical staff.
+
+PHASE 4 — TRIPLE F BUSINESS WORKSPACE
+
+The ordinary business workspace must remain simple. Staff should not need to understand APIs, algorithms, deployment, databases or technical settings.
+
+Provide the business functions actually supported by the current project:
+- Orders and order status.
+- Products, categories, prices and stock/availability.
+- Customer records and order history with appropriate access restrictions.
+- Basic business performance.
+- Delivery/order preparation.
+- Simple notifications and operational tasks.
+
+Role separation:
+A. Business super administrator (Ueli): controls business operations, staff permissions, products, orders, prices and business settings.
+B. Staff: only the functions needed for their responsibilities.
+C. Platform owner/operator: technical infrastructure, maintenance, deployments, monitoring, backups, integrations and platform-level configuration as authorised by the written agreement.
+
+Do not mix technical controls into the staff dashboard. Staff should not see THE ROOM or technical implementation details.
+
+PHASE 5 — THE ROOM: PRIVATE PLATFORM OPERATOR HEADQUARTERS
+
+Create a discreet, separate operator console named:
+
+THE ROOM
+
+Design concept:
+A concealed, cinematic entrance inspired by a secret library and a hidden bookcase passage. A normal-looking botanical journal/book or similarly subtle object acts as the visual trigger. When an authorised operator deliberately opens it and performs the interaction, a refined transition reveals THE ROOM.
+
+Entrance requirements:
+- Do not add a visible “Operator Admin” button to customer or staff navigation.
+- The book/hidden entrance is a discovery/visual layer only, not authentication.
+- Require a separate operator identity and strong server-side authentication.
+- Verify role and permissions on every protected backend request.
+- Do not rely on obscurity, frontend route hiding, client-side flags or a secret URL as security.
+- Do not put access codes, passwords or secret tokens in frontend code.
+- Provide a secure recovery path and session expiry.
+- The operator can replay the entrance animation for testing.
+- Respect reduced-motion preferences.
+- Keep the hidden entrance from disrupting accessibility or ordinary navigation.
+
+Visual direction:
+- Preserve the Triple F identity but make THE ROOM feel like a refined private technical operations centre.
+- Deep forest-green surfaces, warm brass/wood accents, restrained luminous status indicators, clear typography and sophisticated data visualisation.
+- It should feel premium and deliberate, not like a hacker movie cliché.
+- Fully responsive, with mobile controls that remain usable.
+- Avoid overwhelming the operator with every metric at once. Prioritise urgent decisions and provide deeper workspaces on demand.
+
+THE ROOM MODULES
+
+A. COMMAND CENTRE
+- Platform health and availability.
+- Current incidents and unresolved alerts.
+- Orders and operational signals.
+- Integration health.
+- Backup status.
+- Scheduled job status.
+- Recent releases and changes.
+- Work queue and next actions.
+- Clear severity levels and recommended actions.
+- Drill down from summaries to evidence.
+
+B. ACCESS AND ACCOUNTABILITY
+- View authorised roles and permissions.
+- View active sessions and revoke a selected session when authorised.
+- Suspend or revoke delegated access according to the written ownership agreement.
+- Emergency session revocation must require fresh authentication, explicit confirmation and a recorded reason.
+- Maintain an audit trail for privileged actions.
+- Record actor, timestamp, action, target, outcome and relevant request metadata.
+- Log login/logout, failed authentication, product/price/stock/order/settings/role changes, exports, configuration changes, deployments and emergency actions.
+- Never log passwords, session tokens, private message contents or unnecessary sensitive customer data.
+- Make the audit policy clear to authorised administrators.
+- Do not implement covert surveillance or undisclosed access.
+- Preserve a documented recovery route so an authorised owner cannot accidentally permanently lock out the platform.
+
+C. PLATFORM CONTROL
+- Feature flags for safely enabling/disabling individual modules.
+- Global and module-specific kill switches.
+- Maintenance mode with a professional public status message and estimated return time only when known.
+- Ability to pause a faulty integration without taking down the entire platform.
+- Health checks for frontend, backend, persistence, WhatsApp handoff, email and optional APIs.
+- Error logs with readable summaries and technical detail for the operator.
+- Storage growth and data integrity monitoring.
+- Scheduled job status and retry controls.
+- API usage and cost monitoring where available.
+- Configuration history and rollback.
+- Do not expose raw environment secrets in the UI.
+- Maintenance mode must not be used to intentionally disrupt service or pressure the business for payment.
+
+D. RELEASE LABORATORY
+- Versioned release records.
+- Change descriptions and release notes.
+- Staging/preview before production.
+- Automated test, type-check and build gates.
+- Approval step for production release.
+- Deployment status and health monitoring.
+- Rollback to a known-good version.
+- Backup before risky migrations.
+- Record who prepared, approved and deployed each release.
+- Do not silently replace production code or deploy untested changes.
+
+E. INTELLIGENCE LABORATORY
+- List all existing algorithm specifications and implementations.
+- Show status: active, experimental, data-insufficient, paused, degraded or retired.
+- Show data-readiness gates and the reason a model cannot run.
+- Show input data coverage, sample sizes, confidence and evaluation results.
+- Allow safe, validated parameter configuration with version history.
+- Compare model recommendations with actual outcomes.
+- Provide experiment control groups and attribution.
+- Do not label a heuristic as AI or a forecast as fact.
+- Never fabricate model accuracy, revenue lift or business impact.
+
+F. OPERATOR WORKBENCH
+- Personal task list and maintenance checklist.
+- Incident log and resolution notes.
+- Bug tracker and improvement backlog.
+- Private technical documentation.
+- Release notes and implementation records.
+- Scheduled maintenance calendar.
+- Client requests, decisions and approvals.
+- Time/work log if enabled by the operator.
+- Reusable report generation.
+
+G. CUSTOMER AND BUSINESS INTELLIGENCE
+- Customer segments based on actual purchase history.
+- Repeat-purchase and reorder patterns.
+- Product demand and basket affinity.
+- Campaign performance.
+- Retention and customer lifecycle signals.
+- Consent-aware follow-up actions.
+- Export controls with role checks and audit logs.
+- Avoid unnecessary exposure of customer phone numbers and personal information.
+
+H. EMERGENCY CONTROL
+- Pause a broken feature.
+- Disable a faulty integration.
+- Enable a customer-facing maintenance notice.
+- Revoke compromised sessions.
+- Restore a verified backup.
+- Roll back a faulty release.
+- Put the platform into safe/read-only mode if supported.
+- Every high-impact action requires fresh authentication, explicit confirmation, reason, server-side execution and audit record.
+- Keep a recovery path and avoid irreversible one-click destruction.
+
+PHASE 6 — RELIABILITY, MONITORING AND OPERATOR ALERTS
+
+Implement useful monitoring within the existing stack.
+
+Detect and alert on:
+- Public site unavailable.
+- Backend health check failure.
+- Order creation or WhatsApp handoff failure.
+- JSON persistence read/write errors.
+- Data corruption or invalid store structure.
+- Backup failure or backup age exceeding configured policy.
+- Scheduled job failure.
+- Integration failure.
+- Abnormal error-rate or response-time increase.
+- Unusual authentication failures.
+- Storage nearing configured limits.
+
+Alert channels:
+- Start with reliable low-cost options supported by the current project.
+- Email may use Resend only after implementation and valid sender configuration.
+- WhatsApp Cloud API is optional and must not be claimed as available unless properly implemented and configured.
+- Do not send sensitive customer data in alerts.
+- Provide an in-console alert inbox as a fallback.
+- Include severity, timestamp, affected service, concise diagnosis, recommended action and incident reference.
+- Add alert deduplication, cooldowns and escalation rules so the operator is not spammed.
+- Make notification recipients configurable by the authorised operator.
+
+Availability control:
+- Provide scheduled maintenance mode and emergency maintenance mode.
+- Prefer graceful degradation: preserve the public landing page and unaffected services wherever possible.
+- Display a professional status message with an expected return time only if a reliable estimate exists.
+- Automatically clear maintenance mode only when explicitly configured and safe.
+- Never deliberately cause downtime, disable service to manufacture urgency, or conceal a failure from the business.
+- Technical availability controls are for maintenance, incident response and safety.
+
+PHASE 7 — BACKUPS AND DATA RECOVERY
+
+For JSON persistence:
+- Inspect current write patterns and concurrency risks.
+- Use atomic writes where appropriate.
+- Validate data before committing changes.
+- Create timestamped backups according to a configurable retention policy.
+- Avoid unbounded backup growth.
+- Verify backup integrity.
+- Test restore procedures in a safe staging environment.
+- Document what is and is not included in backups.
+- Do not expose backups publicly.
+- Never overwrite the only known-good backup.
+- Add a clear operator view of last successful backup, age, size, verification and restore test.
+- Do not claim backup protection unless restore has been tested.
+
+PHASE 8 — BUSINESS INTELLIGENCE AND VISUAL ANALYTICS
+
+Build a decision-first executive overview plus a deeper analytics workspace.
+
+Executive overview:
+- What changed?
+- What needs attention?
+- What is performing well?
+- What decision should be considered next?
+- What evidence supports the recommendation?
+
+Use multiple appropriate chart types, not just KPI cards and basic bars:
+- Donut/pie charts for composition where meaningful.
+- Bar and stacked-bar charts for comparisons.
+- Line and area charts for trends.
+- Funnel visualisations for order journey conversion.
+- Heatmaps for time/day patterns when sample size supports them.
+- Cohort charts for repeat purchase and retention.
+- Treemaps for product/category contribution.
+- Scatter plots for relationships and outliers.
+- Product affinity matrices for co-purchase patterns.
+- Forecast charts with uncertainty bands when statistically justified.
+- Geographic visualisations only when genuine location data and privacy rules support them.
+
+Requirements:
+- Charts must be interactive where useful: hover details, date filters, segment filters and drill-down.
+- Clicking a chart segment should reveal the underlying relevant records where permission allows.
+- Distinguish revenue, gross margin and net profit. Never call revenue profit.
+- Calculate profit only when cost data is available and sufficiently complete.
+- Clearly mark estimates, forecasts and incomplete datasets.
+- Show sample sizes and date ranges.
+- Do not display false precision.
+- Provide useful empty states for insufficient data.
+- Avoid making recommendations from tiny samples.
+
+PHASE 9 — BEHAVIOURAL INTELLIGENCE AND GROWTH ENGINE
+
+Implement and validate the following modules as real backend-supported features. Do not create UI-only switches that do nothing.
+
+Each module must have:
+- Stable module ID.
+- Enable/disable configuration.
+- Configuration validation.
+- Frequency caps where relevant.
+- Holdout/control percentage where experimentation applies.
+- Shared experiment assignment service.
+- Event tracking for eligible exposure, variant, conversion and outcome.
+- Attribution to customer/order where legally and technically appropriate.
+- Contribution-margin evaluation where cost data exists.
+- Complaint, refund, cancellation and discount guardrails.
+- Kill switch.
+- Tests and documentation.
+
+ACQ-01 — LOCAL POPULARITY INDICATOR
+Show local/corridor popularity only from real, recent order data. Require a minimum sample size of five orders before displaying a local claim. A national fallback may be used only if the fallback is clearly labelled. Never invent popularity.
+
+ACQ-02 — AGRONOMIC URGENCY MESSAGING
+Use crop stage, planting season and reliable weather context to explain genuine time-sensitive agricultural relevance. Do not create false deadlines or imply agronomic certainty where none exists.
+
+ACQ-03 — ASYMMETRIC REFERRAL REWARDS
+Support unique referral codes and configurable rewards for referrer and referee. Validate abuse controls and ensure the reward economics are positive or explicitly approved.
+
+ACQ-04 — POST-DELIVERY REVIEW REQUEST
+Schedule a review request approximately three days after confirmed delivery. Suppress it if there is an unresolved complaint or support ticket. Respect consent and frequency limits.
+
+ACQ-05 — CONTACT-GRAPH INVITATIONS
+Offer voluntary invitations after a successful first order. Do not upload address books or access contacts without explicit consent. Provide shareable referral links/messages instead.
+
+CAT-01 — ANCHORED TIER ARCHITECTURE
+Present meaningful product/bundle tiers where the underlying products and prices are real and configured.
+
+CAT-02 — DEFAULT QUANTITY PREFILL
+Use median historical order quantity only when there is sufficient relevant history. Make quantity editable and never force it.
+
+CAT-03 — BUNDLE-FIRST PRESENTATION
+Allow relevant bundles to appear before individual products where data supports the choice. Preserve clear access to individual products.
+
+CAT-04 — TRANSPARENT SEGMENT COMMERCIAL RULES
+Support approved customer-group or delivery-zone commercial rules that are documented and visible where required. Do not secretly vary prices based on device, inferred wealth, personal vulnerability or covert behavioural profiling.
+
+CAT-05 — COMMERCIAL RELEVANCE BLENDING
+Rank products using relevance, availability, quality of data and business-approved commercial priorities. Do not allow margin to override customer relevance or truthful availability.
+
+CHK-01 — DELIVERY THRESHOLD PROGRESS
+Only implement if the business explicitly configures a real threshold. Triple F's current core promise is free delivery; do not invent a threshold or undermine free delivery.
+
+CHK-02 — POST-ADD RECOMMENDATION
+Offer relevant add-ons after an item is added. Never preselect add-ons or silently alter the basket.
+
+CHK-03 — LOYALTY GIFT LADDER
+Support transparent, configurable rewards with clear eligibility and no hidden conditions.
+
+URG-01 — TIME-BOXED PROMOTION
+Use a server-stored start and end timestamp. Expire promotions automatically. Do not reset countdowns on refresh or fabricate urgency.
+
+URG-02 — REAL STOCK SCARCITY
+Show low-stock signals only from verified stock records and approved thresholds. Never fabricate limited availability.
+
+URG-03 — SUBSTITUTION PATH
+When a product is unavailable, offer relevant alternatives or a request-to-source option. Require customer confirmation.
+
+RET-01 — PRE-LAPSE RETENTION OFFER
+Identify possible churn using actual purchase patterns. Test offers against a holdout group and evaluate incremental contribution margin.
+
+RET-02 — LOYALTY POINTS AND EXPIRY
+Use transparent point balances, earning rules, expiry dates and reminders. Do not silently remove points.
+
+RET-03 — DECLINE COPY OPTIMISATION
+Test clear, respectful wording for declined or abandoned actions. Do not shame, mislead or obstruct the customer.
+
+RET-04 — SEASONAL RE-ENGAGEMENT
+Create relevant seasonal reminders based on real product relevance and consent. Provide easy opt-out.
+
+RET-05 — CASH-FLOW-ALIGNED CAMPAIGNS
+Schedule campaigns around approved business priorities and seasonal demand. Do not infer sensitive personal financial status.
+
+RET-06 — AUTO-REPLENISHMENT
+If supported, make it explicit opt-in. Never enable recurring orders by default. Provide easy pause and cancellation.
+
+RET-07 — RETENTION BEFORE CANCELLATION
+Offer pause, skip or reduced frequency where relevant, but always provide a clear final cancellation route without obstruction.
+
+GEO-01 — CONSENT-AWARE PROXIMITY
+Use location only with permission or a valid, clearly disclosed business purpose. Prefer coarse delivery zones when precise location is unnecessary.
+
+GEO-02 — DELIVERY-ZONE RULES
+Preserve the approved free-delivery policy. If the business later configures zone-specific terms, show them clearly before the customer commits. Never surprise customers with a charge at checkout.
+
+PHASE 10 — EXISTING ALGORITHM AUDIT AND UPGRADE
+
+The previous code audit found 11 algorithm specifications in server/lab/registry.ts. Recount the actual current registry before relying on this number.
+
+Previously identified algorithm families included:
+1. Session behavioural intent and channel attribution scoring.
+2. Chichewa-aware typo-tolerant Damerau/Levenshtein fuzzy search.
+3. Hybrid item co-occurrence using Jaccard/lift and content affinity.
+4. Living catalogue adaptive priority ranker.
+5. Complementary basket pairing scorer in free-delivery mode.
+6. Bayesian Beta-Bernoulli campaign headline/slot bandit with data gates.
+7. Empirical RFM segmentation and reorder interval hazard detection.
+8. BG/NBD plus Gamma-Gamma customer lifetime value model, subject to data-readiness gates.
+9. Croston SBA intermittent-demand forecasting with weather fusion.
+10. Wednesday Lilongwe corridor batching and delivery-risk guard.
+11. Z-score revenue anomaly detection with grounded Gemini analysis.
+
+For every existing algorithm:
+- Find the actual implementation, not just its registry description.
+- Confirm whether it is called in production.
+- Verify input data and output consumers.
+- Check data readiness and fallback behaviour.
+- Add tests and explain its limitations.
+- Add backtesting where applicable.
+- Avoid model activation below minimum sample thresholds.
+- Compare predictions to later observed outcomes.
+- Track version and configuration.
+- Add a safe disable switch.
+- Never claim an algorithm is intelligent merely because its name sounds sophisticated.
+
+Data gates previously seen in the registry included:
+- Campaign bandit: at least 30 tracked campaign impressions and 5 conversions.
+- BG/NBD + Gamma-Gamma: at least 20 unique customers and 10 repeat buyers.
+Re-verify these gates against source code and preserve or improve them only with evidence.
+
+PHASE 11 — SHARED EXPERIMENT AND ATTRIBUTION INFRASTRUCTURE
+
+Build one shared experiment assignment service rather than separate inconsistent logic in each module.
+
+Requirements:
+- Deterministic assignment for the same eligible customer and experiment.
+- Customer privacy and anonymous-session fallback.
+- Explicit holdout assignment.
+- Stable variant IDs.
+- Exposure event recorded only when the customer genuinely sees the treatment.
+- Conversion and outcome events linked where possible.
+- Avoid double-counting repeated exposure.
+- Configurable frequency caps.
+- Experiment start/end dates and sample size.
+- Guardrails for margin, discount depth, complaints, cancellations and delivery costs.
+- Stop or flag experiments that breach approved guardrails.
+- Report incremental effect against control, not raw activity alone.
+- Do not declare a winner without sufficient sample and uncertainty analysis.
+
+Suggested common event fields:
+event_id, timestamp, module_id, experiment_id, variant_id, customer_id_or_anonymous_id, session_id, order_id, event_type, value, metadata_minimised.
+
+Do not collect unnecessary personal data. Define retention and access controls.
+
+PHASE 12 — AUTOMATIONS AND SCHEDULED JOBS
+
+Use the existing backend scheduler or a lightweight local scheduler compatible with the current architecture. Do not add a paid automation platform unless explicitly approved.
+
+Potential jobs:
+- Daily business briefing.
+- Weekly performance summary.
+- Backup and backup verification.
+- Order/delivery preparation reminders.
+- Review request after confirmed delivery.
+- Loyalty expiry reminders.
+- Seasonal re-engagement.
+- Reorder opportunity detection.
+- Stock and demand monitoring.
+- Campaign evaluation.
+- Nightly error/retention analysis.
+- Monthly operator service report.
+
+Requirements:
+- Idempotent jobs; retries must not duplicate messages or rewards.
+- Store job execution status and last successful run.
+- Add retry limits, dead-letter/error handling and operator alerts.
+- Respect consent and frequency caps.
+- Make schedules configurable.
+- Do not send customer communications unless consent and channel configuration are valid.
+- Provide a dry-run/preview mode for message campaigns.
+
+PHASE 13 — LINK PREVIEW, SEO AND BRAND SHARING
+
+Complete the social-sharing metadata.
+
+Verify and implement:
+- og:title
+- og:description
+- og:type
+- og:url
+- og:image
+- og:image:width
+- og:image:height
+- og:image:alt
+- twitter:card
+- twitter:title
+- twitter:description
+- twitter:image
+- canonical URL
+- favicon and app icons
+- meaningful page titles and descriptions
+
+Create a dedicated 1200 × 630 Open Graph image using the official Triple F logo and authentic farm imagery. Use the existing green brand identity, clear visual hierarchy and the “Fresh From The Farm” tagline. Do not invent a new logo or use an unrelated stock image.
+
+Requirements:
+- The image must be served from a stable, publicly accessible HTTPS URL.
+- Use absolute URLs in metadata.
+- Ensure the image route is not blocked by authentication, robots rules or server configuration.
+- Verify the deployed HTML contains the metadata.
+- Provide a way to inspect the image URL and metadata in THE ROOM.
+- Explain that social platforms, including WhatsApp, may cache old previews and that cache refresh can take time.
+- Do not claim preview success based only on source code; test the public URL where possible.
+
+PHASE 14 — SECURITY AND PRIVACY
+
+- Server-side role-based access control for every privileged route.
+- Secure session cookies: HttpOnly, Secure in production, appropriate SameSite setting.
+- CSRF protection where relevant.
+- Rate limiting on authentication and sensitive endpoints.
+- Strong password/passcode hashing; no plaintext secrets.
+- Session expiry and revocation.
+- Input validation and output encoding.
+- Safe file upload validation if uploads exist.
+- Restrict sensitive exports.
+- Protect backups and logs.
+- Avoid exposing stack traces and secrets to customers.
+- Audit sensitive changes.
+- Use least privilege.
+- Document data collected, why it is collected, who can access it and how long it is retained.
+- Provide reasonable customer privacy and opt-out controls for marketing.
+- Do not implement hidden backdoors, covert staff surveillance, secret data exports or undisclosed lockout mechanisms.
+- The concealed visual entrance to THE ROOM must never substitute for real security.
+
+PHASE 15 — COMMERCIAL OPERATING MODEL SUPPORT
+
+Build system features that make a recurring maintenance partnership easy to deliver and demonstrate.
+
+In THE ROOM include:
+- Monthly service report generator.
+- Work completed and release history.
+- Maintenance actions and incidents.
+- Uptime and availability history.
+- Backup verification history.
+- Security and dependency updates.
+- Performance observations.
+- Algorithm and experiment results.
+- Outstanding risks and recommended work.
+- Approved roadmap and next release.
+- Service-period dates and report export.
+
+The platform may support reminders for maintenance renewal and service-period tracking, but must not secretly disable service when a payment is late. Any suspension or service limitation must follow the written agreement, notice period, lawful process and a documented recovery/export path.
+
+Do not invent prices or commercial terms. Leave fee amounts, response times, included work allowance, payment dates and service levels configurable and documented outside the code until agreed by the parties.
+
+PHASE 16 — TESTING AND ACCEPTANCE CRITERIA
+
+Run and report:
+- Existing test suite.
+- New unit tests.
+- Backend integration tests.
+- Authentication and role permission tests.
+- Order and WhatsApp message tests.
+- Free-delivery regression tests.
+- Persistence and backup/restore tests.
+- Scheduler idempotency tests.
+- Experiment assignment and attribution tests.
+- Feature flag and maintenance-mode tests.
+- Mobile responsive tests at 320, 360, 375, 390 and 430 pixels.
+- Accessibility checks for keyboard use, labels, contrast and reduced motion.
+- Production build.
+- TypeScript checks.
+- Basic performance checks on low-end mobile assumptions.
+
+Critical acceptance criteria:
+1. Existing customer and admin functionality remains operational.
+2. Original landing page remains operational.
+3. Free delivery remains correctly represented and enforced.
+4. WhatsApp order handoff works and includes correct basket and delivery details.
+5. Customer mobile interface is clear, uncluttered and usable.
+6. Admin workspace is simple for ordinary staff.
+7. THE ROOM is absent from ordinary navigation and protected server-side.
+8. No frontend secret or hardcoded credential exists.
+9. Operator alerts are deduplicated and actionable.
+10. Maintenance mode does not unnecessarily take down the original landing page.
+11. Backup restore is tested, not merely assumed.
+12. Every implemented algorithm has real backend behaviour and tests.
+13. Analytics distinguish actual values from estimates and forecasts.
+14. Social preview metadata includes a valid image URL.
+15. No fake metrics, fake stock, fake testimonials or fabricated success claims.
+16. No intentional service disruption or covert lockout mechanism exists.
+
+PHASE 17 — IMPLEMENTATION METHOD
+
+Work in controlled stages:
+1. Audit and baseline.
+2. Fix critical defects and preserve current functionality.
+3. Improve customer mobile UX.
+4. Improve ordinary business workspace.
+5. Implement THE ROOM foundation and access controls.
+6. Implement monitoring, alerts, backups and maintenance controls.
+7. Upgrade analytics and existing algorithms.
+8. Implement growth modules in data-ready priority order.
+9. Complete social preview metadata and image.
+10. Run regression and acceptance tests.
+11. Produce documentation and a release report.
+
+Do not attempt to implement every advanced module in one risky, unreviewed change. Prioritise reliable foundations and implement modules in coherent batches. Keep the project buildable after each stage.
+
+If an external API key, sender verification, domain configuration, provider account or paid service is missing:
+- Implement a clean optional adapter and configuration UI if useful.
+- Keep the core platform functional without it.
+- Clearly mark it “Not configured”.
+- State exactly what the owner/operator must provide.
+- Never pretend the integration is live.
+
+FINAL DELIVERABLES
+
+When finished, provide:
+1. A concise summary of what was actually implemented.
+2. A list of files/components changed.
+3. A list of existing features preserved.
+4. A list of features implemented and verified.
+5. A list of features not implemented and the exact blocker.
+6. Test results with pass/fail counts.
+7. Security and permission changes.
+8. Database/JSON data migration and backup notes, if any.
+9. Required environment variables, without revealing their values.
+10. Deployment instructions.
+11. A short operator guide for THE ROOM.
+12. A short staff guide with plain language.
+13. A monthly service-report example based only on real measured data.
+14. Known limitations and recommended next release.
+
+STRICT REPORTING RULE
+
+Never say “done”, “fully secure”, “production ready”, “integrated”, “automated” or “tested” unless the corresponding behaviour has actually been implemented and verified.
+
+If the platform cannot complete a task because of missing credentials, hosting access, provider setup or insufficient data, say so plainly. Do not fabricate a successful result.
+
+FINAL PRODUCT STANDARD
+
+The finished product should feel like a premium, dependable farm-commerce platform:
+- Customers experience simplicity.
+- Staff experience clarity.
+- Ueli experiences useful business control.
+- The authorised technical operator experiences deep operational visibility and control.
+- The business receives reliable service.
+- The operator can prove the work delivered and maintain a legitimate recurring partnership.
+
+Build the real system. Preserve what works. Improve what is weak. Test everything that matters.

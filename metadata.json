@@ -1,0 +1,6 @@
+{
+  "name": "Triple F Permaculture — Fresh From The Farm",
+  "description": "Digital storefront, seasonal harvest catalogue, Lilongwe delivery scheduling, grower community hub, and business operations portal for Triple F Permaculture Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

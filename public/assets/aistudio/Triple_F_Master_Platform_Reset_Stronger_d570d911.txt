@@ -1,0 +1,306 @@
+TRIPLE F PERMACULTURE LTD
+MASTER PLATFORM RESET & EVOLUTION
+CONSOLIDATED EXECUTION DIRECTIVE
+SOURCE: December 6, 2026 project ZIP + all subsequent decisions
+
+MISSION
+Upgrade the EXISTING Triple F Market into an integrated, scalable digital business platform. Do not start over, replace the application with a template, or merely produce an audit/mockup. Inspect the actual source, preserve working systems and business records, then implement, test and deliver real improvements.
+
+Operate as principal software architect, senior full-stack engineer, ecommerce specialist, UX researcher, security engineer and business-intelligence engineer. Challenge weak implementations. Prefer the smallest reliable change that achieves the requirement.
+
+A. NON-NEGOTIABLE GUARDRAILS
+1. The supplied ZIP and its actual source code are the source of truth. Verify every prior audit detail before relying on it.
+2. Preserve the existing Express + JSON architecture unless a demonstrated limitation requires change. No Firebase, paid AI APIs, unnecessary databases, subscriptions or expensive services.
+3. Preserve existing products, IDs, orders, customers, settings, images, backups, working features, WhatsApp ordering, free delivery, brand identity and agreed operator arrangements.
+4. Never reset, overwrite, silently discard, fabricate or casually migrate business data. Back up first; use reversible, backward-compatible migrations.
+5. Do not expose secrets, credentials, customer information or operator controls in frontend code.
+6. No covert sabotage, destructive switches, hidden backdoors, deceptive order manipulation or unauditable service interference.
+7. No fake dashboards, dead buttons, simulated success, placeholder functionality presented as complete, invented analytics or fabricated test results.
+8. Keep customer experience simple even when internal systems are sophisticated.
+9. Use existing dependencies and patterns where sound. Add dependencies only with a clear benefit and low-cost maintenance case.
+10. If tokens/time are limited, preserve data and security first, then working commerce, inventory, operator access, and proceed in resumable phases. Never claim unfinished work is complete.
+
+B. PHASE 0 — SOURCE AUDIT AND BASELINE (MANDATORY)
+Before editing:
+- Inspect the complete ZIP, project tree, package manifests, frontend, backend, APIs, components, routes, data files, authentication, permissions, image assets, tests, build/deployment scripts and configuration.
+- Locate and inspect data/store.json and its backup, if present.
+- Verify the prior audit claims: Express + JSON backend; catalogue size/categories; approximately 32 image assets/28.4 MB; fuzzy search; Chichewa synonyms; three-stage basket/checkout; WhatsApp order generation; free delivery; admin functionality. These are leads, not facts until verified.
+- Map existing data schemas, product identifiers, order lifecycle, persistence paths, image references, credentials/configuration and all working features.
+- Identify security, data-loss, concurrency, accessibility, performance and UX risks.
+- Run existing tests/build/health checks before changes where possible. Record baseline results and failures.
+- Create a timestamped, restorable backup of all persistent data and relevant configuration. Never include exposed secrets in reports.
+- Produce a concise implementation plan and a file/change map. Then continue implementation; do not stop at the report.
+
+C. THREE DISTINCT, INTEGRATED EXPERIENCES
+1. CUSTOMER STOREFRONT: fast, beautiful, multilingual shopping with minimal friction.
+2. BUSINESS WORKSPACE: straightforward daily operations for Ueli and authorised staff.
+3. THE ROOM: separate, private operator technical headquarters. It is not a staff dashboard and must not appear in ordinary customer navigation. Enforce all access server-side.
+
+D. CUSTOMER STOREFRONT AND UX
+Preserve the existing logo and green identity. Reorganise the mobile homepage around:
+1. Clear Triple F identity.
+2. Immediate shopping entry.
+3. Prominent, accessible search.
+4. Simple visual categories.
+5. Relevant featured products.
+6. Clearly visible FREE DELIVERY.
+7. Farm story/details below the main shopping journey.
+
+Remove repetitive banners, competing calls to action, unnecessary introductory content and excessive category choices. Do not make customers understand farm operations before they can shop.
+
+Use simple customer categories mapped to actual existing products without changing underlying product IDs:
+- Fresh Produce
+- Plants and Seedlings
+- Animal Products
+- Preserves and Other Farm Products
+Adapt labels/mapping if actual catalogue data requires it; never invent products or force an inaccurate category.
+
+Product cards must clearly show genuine product photo, identity, price, selling unit, availability and purchase/request action. Support the actual units in inventory, including kg, bundles, jars, punnets, trays, individual birds and potted seedlings. Never leave a price unit ambiguous.
+
+Product detail should be concise. Show benefits, uses, preparation/growing guidance and specifications only when verified. Keep product translations and supplementary content separate from core product records.
+
+E. SEARCH AND GUIDED DISCOVERY
+Preserve and improve the existing fuzzy-search foundation and Chichewa synonym dictionary. Rank exact matches above partial matches, then fuzzy/approximate matches. Support:
+- Product names and familiar/alternative names.
+- English and Chichewa terms, plus approved translations/synonyms for enabled languages.
+- Partial matching, typo tolerance and useful suggestions.
+- Descriptions and verified use cases.
+- Category relevance and accurate availability.
+- Helpful empty-result recovery without fabricating results.
+
+Add an optional lightweight guided shopping assistant using local rules and actual catalogue data. It can guide shoppers by intent (food, planting, animal products, fresh produce, particular farm products). It must never block normal browsing, invent product relationships or imply an unavailable item can be purchased.
+
+F. BASKET, CHECKOUT AND ORDER HANDOFF
+Simplify the existing three-stage checkout. Remove Smart Basket Pairing and promotions from the critical checkout path. Keep the floating mobile basket.
+
+Preserve:
+- Persistent basket state and recovery after interruption.
+- Quantity changes and product removal.
+- Delivery selection, pickup where supported and delivery-area/instruction details.
+- Customer details without mandatory registration.
+- Accurate totals and existing FREE DELIVERY rules.
+- WhatsApp order generation and a clear fallback if WhatsApp cannot launch.
+
+Revalidate current price, availability and relevant stock before handoff. If an item changed, explain exactly what changed and let the customer decide; never silently delete or substitute it.
+
+Track order/handoff states distinctly: order prepared; WhatsApp opened; message sent only if verifiable; staff received/reviewed; order confirmed; processing; ready; dispatched; completed or cancelled. Opening WhatsApp is NOT proof the customer sent a message or that staff confirmed an order. Preserve order details and provide clear next steps.
+
+Prevent duplicate order creation/actions where possible. Do not count unconfirmed requests or pending orders as completed sales.
+
+G. MULTILINGUAL / LOCALISATION ARCHITECTURE
+Initial storefront languages:
+1. English
+2. Chichewa
+3. German
+4. French
+5. Italian
+6. Chitumbuka
+
+Use an extensible locale architecture for future languages. Consider Swiss French, Swiss Italian and Romansh as future localisation options. Use Standard German as the primary German written language; optional Swiss German wording must be reviewed and must not be treated as one standard written dialect.
+
+Ueli must be able to use the business administration in German. Allow each customer and administrative user to select and retain their language. Offer first-visit language selection, switching at any time, and preserve basket/checkout state during switching.
+
+Localise all meaningful interface content, not just navigation: categories, approved product names/descriptions, search synonyms, availability, delivery, basket, checkout, validation, errors, order messages, customer notifications, business workspace and admin labels.
+
+Build central translation dictionaries with stable keys, English fallback and a way to identify missing/unreviewed translations. Keep product translations linked to permanent product IDs and separate from core inventory. Use reviewed agricultural terminology. Never present unreviewed machine translation as authoritative; mark missing translations and fall back safely.
+
+H. PERMANENT MASTER INVENTORY
+Every product is registered once and retains a permanent unique ID. Support:
+- Stable unique ID; name; category; concise descriptions; translations.
+- Selling unit; current price; image references and optional additional images.
+- Availability and storefront visibility as separate fields.
+- Optional stock quantity and low-stock threshold.
+- Production/sourcing metadata.
+- Created/modified timestamps and change history.
+
+Availability states, implemented distinctly:
+IN STOCK
+MADE TO ORDER
+REQUEST ONLY
+TEMPORARILY UNAVAILABLE
+HIDDEN
+
+A product may remain visible while unavailable and offer a request action. HIDDEN removes it from ordinary customer discovery but does not delete it. Deactivation/reactivation must preserve ID, history and image references.
+
+Image persistence is mandatory: upload each image once, associate it permanently with a product, and store a stable local/server asset reference—not a temporary browser/blob URL. Availability or price changes must never require reuploading. Allow deliberate image replacement, retain/recover old references where practical, avoid duplicate files and optimise without breaking existing references. Verify the existing image inventory before changing it.
+
+Build searchable quick inventory controls. Staff can change availability directly from the list, update prices/quantities, filter categories, activate/deactivate, review recent changes and perform validated bulk actions without unnecessary edit forms. Never show tracked zero stock as purchasable. Do not assume stale stock quantities are accurate after prolonged unavailability; require verification before marking stock available where appropriate.
+
+Support validated CSV import/export, bulk initial registration, duplicate detection, clear row-level errors and reusable image references. Imports must be previewed/validated before committing and must not overwrite existing products accidentally.
+
+I. COMMERCE AND DEMAND ALGORITHMS
+Use transparent, locally executable algorithms based on real data; no paid AI API required. Implement:
+- Search relevance: exact > partial > approved synonym > fuzzy, adjusted by category and availability.
+- Product complementarity from verified relationships only (e.g. seedlings with relevant growing supplies, vegetables with complementary products, legitimate bundles).
+- Available alternatives when an item is unavailable; never recommend unavailable items as purchasable.
+- Demand scoring from measurable product views, searches, basket additions, completed orders, repeated requests and availability history.
+- Repeat-purchase pattern identification from legitimate order history.
+- Seasonal demand analysis from historical activity and verified availability.
+
+Keep signals separate: views/searches/interest are not sales. Distinguish completed revenue from pending orders, requests and estimates. Avoid intrusive recommendations and unsolicited bulk messages. Predictions are estimates, not guaranteed demand. Make scoring understandable and tuneable; do not add manipulative price changes or deceptive scarcity.
+
+J. CUSTOMER RELATIONSHIP MANAGEMENT
+Provide customer records only for information needed to fulfil service:
+- Contact details and communication preferences.
+- Order and request history.
+- Relevant service notes.
+- Repeat-customer indicators and useful activity summaries.
+
+Apply role-based access and minimise collection/retention. Obtain appropriate consent for marketing, record preferences and honour opt-outs. Service/order communication must be distinguished from marketing. Use aggregate data where identity is unnecessary. Never expose customer contacts to unauthorised staff or in public analytics.
+
+K. BUSINESS INTELLIGENCE AND DAILY BRIEFING
+Build useful, auditable reporting:
+- Confirmed sales/revenue, pending orders and requests separately.
+- Order volume, average order value, repeat orders and trends.
+- Product/category performance and period comparisons.
+- Popular products and frequently requested unavailable products.
+- Emerging/declining demand, replenishment needs and seasonal opportunities.
+
+Calculate revenue only from valid confirmed/completed order records according to the actual business workflow. Document the chosen definition. Avoid double counting, cancelled orders and duplicate handoffs.
+
+Provide a concise daily briefing:
+- What needs attention today?
+- Which orders require review?
+- Which products need availability/stock updates?
+- What are customers requesting?
+- Which products are performing well?
+- What operational failures occurred?
+- Which opportunities merit review?
+
+Alerts should be prioritised and actionable, not noisy. Include new orders, meaningful low stock, high-demand unavailable items, failed order processing/persistence, repeated requests and backup failures.
+
+L. PRODUCTION, REQUESTS AND SOURCING
+Customers can request items not currently stocked, because Triple F may produce or source products. Capture product, quantity, date, contact if voluntarily provided, preferred timeframe and status. Aggregate repeated requests and show staff recurring demand.
+
+Provide internal production-opportunity insights using actual requests, sales, availability and recorded production information. Do not imply production capacity or supply is guaranteed.
+
+Sourcing records may include product, supplier, estimated cost, expected availability, customer requests and progress. Supplier details and internal costs must never appear on the public storefront.
+
+M. ORDER AND DELIVERY WORKSPACE
+Create one central operational order workspace. Support statuses only where the real process uses them:
+NEW; AWAITING REVIEW; CONFIRMED; PROCESSING; READY; DISPATCHED; COMPLETED; CANCELLED.
+
+Record status changes, timestamps and responsible staff. Preserve historical orders. Keep FREE DELIVERY prominent and preserve existing eligibility/configuration. Never introduce delivery fees or alter eligibility without authorised business configuration. Support accurate delivery instructions and pickup where already supported. Keep customer and staff order states consistent.
+
+N. BUSINESS WORKSPACE AND PERMISSIONS
+Build a calm, bright, accessible dashboard consistent with Triple F branding. Staff must be able to manage orders, inventory, availability, prices, requests, customers (as authorised), sourcing, stock alerts and relevant statistics without technical knowledge.
+
+Implement server-enforced role-based permissions for owner/manager/staff roles based on actual business needs. Restrict customer PII, exports, price changes, user management and sensitive actions appropriately. Ueli must have German administration. Do not expose THE ROOM, operator configuration, hosting controls or operator credentials to ordinary staff. Log sensitive actions.
+
+O. THE ROOM — PRIVATE OPERATOR HEADQUARTERS
+This is a critical requirement. Keep it separate from ordinary staff administration and inaccessible through normal customer navigation. Use independent operator authentication, server-side authorisation and secure recovery. Preserve the previously agreed operator access arrangements; inspect the actual source/configuration to verify them. Never guess, reveal or hardcode credentials in client code. Do not break existing legitimate operator access.
+
+Operator capabilities:
+1. Application/frontend/backend health and status.
+2. Hosting/deployment configuration and deployment history.
+3. Maintenance mode with honest customer-facing status message.
+4. Contractually authorised service suspension and restoration.
+5. Technical configuration controls without exposing secrets.
+6. Monitoring for frontend/backend health, storage, JSON persistence, failed order handoffs, image loading, performance, application errors, security events and backup status.
+7. Operator alerts for significant incidents.
+8. Backup creation, verification, rotation, restore and recovery.
+9. Deployment rollback to a known-good version where supported.
+10. Audit trail of operator actions and service/payment events.
+
+Service/payment protection must be legitimate and auditable under the agreed ownership/service arrangement: record payment status, due dates, documented notices, grace periods and resolution; provide overdue alerts; allow contractually authorised suspension only after the configured notice/grace process; show truthful maintenance/service messages; preserve all data and backups during suspension; provide controlled restoration after resolution. Do not make customer orders inaccessible or corrupt data as leverage. Do not implement covert sabotage, destructive switches, hidden backdoors, deceptive downtime or unauthorised access.
+
+Separate technical availability from payment status. Log who initiated each action, when, why, applicable notice and restoration. Require confirmation for high-impact actions. Provide an emergency recovery path that does not depend on the unavailable storefront.
+
+P. SECURITY, DATA INTEGRITY AND RECOVERY
+Implement and test:
+- Server-side input validation and output-safe handling.
+- Secure authentication and password/session handling using established project-compatible methods.
+- Server-side role/permission checks on every protected API/action.
+- Secure secret/config management; no secrets in bundles, logs or source-controlled defaults.
+- Atomic JSON persistence (write temp, flush/validate where practical, then safe replace).
+- Concurrency protection/serialised writes or equivalent to prevent lost updates.
+- Schema validation and safe migration.
+- Automated, timestamped backups with rotation and failure alerts.
+- Backup integrity verification and tested restore procedure.
+- Audit logs for inventory, price, order, permission, configuration and operator actions.
+- Duplicate-action/idempotency protection for orders and imports.
+- Error recovery and safe failure states.
+- Data minimisation and protection of customer details.
+
+Never assume a backup is valid merely because a file exists. Test restoration against a copy/staging dataset before relying on it. Keep backup paths and permissions secure.
+
+Q. DESIGN, ACCESSIBILITY AND PERFORMANCE
+Preserve the existing Triple F logo and green palette; complement it, do not redesign it. Luxury simplicity: warm genuine farm photography, clear typography, strong hierarchy, consistent product cards, generous spacing, restrained animations and accessible controls. Do not change the colour theme merely for novelty.
+
+Customer UI must not resemble an enterprise dashboard. Business UI should be calm and easy for Ueli/staff. THE ROOM may be technically dense but organised.
+
+Verify actual image count and size (previous estimate: 32 files / 28.4 MB). Optimise responsive images, WebP/AVIF where supported, compression, lazy loading, caching and appropriate dimensions. Avoid unnecessary duplicates and preserve source images/rollback. Improve catalogue rendering, search performance, network requests and JavaScript execution. Prioritise affordable Android devices and limited mobile data. Essential information/actions must not depend on animation or large images.
+
+Test layouts at 320, 360, 375, 390 and 430 px, plus a wider desktop layout. Ensure keyboard/accessibility basics, readable contrast, labels, touch targets and clear loading/empty/error states.
+
+R. CUSTOMER FAILURE LABORATORY
+Execute at least 20 distinct, genuine scenarios—not claimed simulations. Include first-time and returning visitors; low digital literacy; English/Chichewa shoppers; German administration; small screens; slow/interrupted connections; spelling mistakes; unknown product names; unavailable products; basket interruptions; price/stock changes during checkout; WhatsApp unavailable; uncertain order completion; delivery/pickup; language switching; and staff order review.
+
+Test full journeys: find product; understand price/unit; determine availability; add multiple products; adjust quantity; switch language; select delivery/pickup; enter details; generate WhatsApp message; recover from interruption; verify resulting order state.
+
+Measure actual search success, time-to-find where measurable, comprehension, basket success, checkout completion, handoff state, errors and abandonment where instrumentation permits. Record method, test data, actual outcomes, defects and fixes. Do not invent users, metrics, sample sizes or millions of simulations.
+
+S. IMPLEMENTATION AND REGRESSION GATES
+Work incrementally and preserve a known-good state.
+
+Recommended sequence:
+0. Audit, baseline tests and verified backups.
+1. Data safety, schema/migration and security foundations.
+2. Customer homepage/catalogue/search/product UX.
+3. Basket, checkout, WhatsApp state and free-delivery regression.
+4. Permanent inventory, image persistence, quick controls and CSV.
+5. Localisation and German business workspace.
+6. Orders, CRM, requests, production/sourcing and staff permissions.
+7. Business intelligence and local commerce algorithms.
+8. THE ROOM, monitoring, backup/recovery and legitimate service controls.
+9. Performance, accessibility and mobile usability.
+10. Full regression, failure scenarios and acceptance.
+
+Do not force this sequence if a dependency requires a different safe order. Do not rewrite a working feature just to match a preferred architecture.
+
+After each phase:
+- Run relevant tests/build/health checks.
+- Inspect diffs and persistent data changes.
+- Verify existing functionality still works.
+- Fix regressions before proceeding.
+- Keep backups and a concise progress log.
+
+Final validation must include existing automated tests, new regression tests, TypeScript checks if used, production build, backend health, inventory persistence, image reference persistence, CSV validation, search ranking, multilingual fallback/switching, basket persistence, price/availability revalidation, free-delivery calculations, WhatsApp generation/fallback, order-state accuracy, permissions, audit logs, concurrency, backup/restore, maintenance/restoration and mobile scenarios.
+
+T. ACCEPTANCE STANDARD
+CUSTOMERS: can shop without staff assistance; understand product price/unit/availability; find real products; switch language; keep their basket; order simply; understand whether WhatsApp opened, staff reviewed and order was confirmed.
+
+STAFF: can quickly manage products, availability, prices, stock, orders, customer requests and sourcing without reuploading images or needing technical skills.
+
+UELI/MANAGEMENT: can use German administration; understand sales, demand, orders and operational priorities; manage everyday operations.
+
+OPERATOR: has private THE ROOM; verified operator access; server-side authority; monitoring/alerts; maintenance/deployment/rollback; verified backups/recovery; audit logs; and contractually agreed, transparent service/payment controls.
+
+PLATFORM: preserves historical data, product IDs, image references, logo, green identity, free delivery and WhatsApp ordering; works on affordable Android devices; avoids unnecessary paid dependencies; remains maintainable and expandable.
+
+U. REQUIRED FINAL REPORT
+At completion, report concisely and truthfully:
+- What was inspected and verified.
+- Architecture and data structures found.
+- Backup location and whether restore was tested.
+- Features actually implemented.
+- Files/modules changed.
+- Migrations and data changes.
+- Tests/builds/health checks actually run, with pass/fail results.
+- Mobile widths/devices tested.
+- Security/permission checks performed.
+- Known defects, limitations and incomplete phases.
+- Exact next steps to resume safely.
+
+Do not say “complete” if any acceptance-critical feature remains a placeholder, untested or unfinished. Deliver the upgraded working project/source, not just a plan or report.
+
+FINAL PRINCIPLE
+CUSTOMERS EXPERIENCE SIMPLICITY.
+STAFF EXPERIENCE CONVENIENCE.
+MANAGEMENT EXPERIENCES CLARITY.
+THE OPERATOR RETAINS LEGITIMATE TECHNICAL AUTHORITY.
+THE BUSINESS BECOMES MORE INTELLIGENT AS REAL DATA ACCUMULATES.
+
+COMPLEXITY UNDER THE HOOD.
+SIMPLICITY ON THE SURFACE.
+A PLATFORM THAT GROWS WITH THE BUSINESS.

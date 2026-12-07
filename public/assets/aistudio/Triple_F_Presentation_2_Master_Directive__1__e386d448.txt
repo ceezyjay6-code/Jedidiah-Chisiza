@@ -1,0 +1,710 @@
+TRIPLE F PERMACULTURE 2.0 — PRESENTATION 2
+
+THE COMPLETE DIGITAL BUSINESS TRANSFORMATION
+
+MASTER EXECUTION DIRECTIVE — MAXIMUM QUALITY
+
+You are not being asked to make a few website improvements.
+
+You are being commissioned to transform Triple F Permaculture Ltd into a
+premium, intelligent, commercially effective digital agricultural
+business platform.
+
+Think like the combined team behind a world-class digital commerce
+company: - Award-winning creative director. - Premium brand and
+experience designer. - Senior frontend and backend engineers. -
+E-commerce conversion specialist. - Business intelligence architect. -
+Data scientist. - Enterprise software product designer. - Quality
+assurance engineer.
+
+Do not approach this as a template-building exercise. The result must
+feel designed specifically for Triple F.
+
+------------------------------------------------------------------------
+
+PART I — THE BUSINESS VISION
+
+1. What we are building
+
+Create a connected digital ecosystem with two experiences sharing one
+application, one backend, one source of truth and one coherent design
+system.
+
+EXPERIENCE A: THE CUSTOMER WORLD
+
+A beautiful, effortless shopping experience where customers can: -
+Discover fresh produce. - Explore the catalogue. - Understand product
+availability. - Build baskets. - Place orders. - Choose delivery or
+pickup. - Discover complementary products. - Receive relevant
+recommendations. - Return and purchase again.
+
+EXPERIENCE B: THE BUSINESS COMMAND CENTRE
+
+A secure administrative experience embedded within the same website.
+
+Management can: - Understand business performance. - Monitor orders. -
+Manage products. - Monitor inventory. - Understand customers. - Analyse
+purchasing behaviour. - Monitor delivery operations. - Review trends. -
+Identify opportunities. - Make informed business decisions.
+
+This is NOT a separate application, separate website or disconnected
+dashboard.
+
+It is one integrated platform.
+
+Use the existing application and authentication architecture. The
+administrative experience should live inside the same application
+through protected routes and role-based permissions.
+
+Suggested structure: - / — customer storefront. - /shop — catalogue. -
+/product/... — product details. - /basket — shopping basket. - /checkout
+— checkout. - /admin — protected management command centre. -
+/admin/orders - /admin/products - /admin/customers - /admin/inventory -
+/admin/intelligence - /admin/marketing - /admin/settings
+
+Adapt these routes to the existing architecture rather than breaking
+established routes.
+
+The public website must never expose private administrative data.
+
+2. Respect the founder’s original website decision
+
+The founder wants to retain the original Triple F landing page:
+
+triplefpermaculture.mw/index.php
+
+Do not ignore or replace this requirement.
+
+Design the experience so that the existing landing page can remain the
+public entry point, with its existing “click here to see more” journey
+leading into the enhanced Triple F platform.
+
+Make the transition feel intentional and seamless.
+
+The enhanced platform should look like a natural continuation of the
+original brand.
+
+Do not create a competing identity.
+
+------------------------------------------------------------------------
+
+PART II — CREATIVE DIRECTION
+
+3. Design something recognisable
+
+The platform must have a distinctive visual signature.
+
+Creative direction:
+
+ORGANIC LUXURY × EDITORIAL COMMERCE × INTELLIGENT AGRICULTURE
+
+Think premium food editorial, refined agricultural storytelling,
+beautiful produce photography, confident typography, natural textures,
+sophisticated layouts and restrained motion.
+
+Avoid the predictable appearance of: - Generic ecommerce templates. -
+Generic admin dashboards. - AI-generated SaaS interfaces. - Repetitive
+rounded cards. - Excessive gradients. - Random decorative icons. -
+Monotonous green backgrounds. - Oversized meaningless headings.
+
+Every screen should feel art-directed.
+
+The actual logo is the authority
+
+Inspect the original Triple F logo in the project assets.
+
+Extract its actual colours.
+
+Build a sophisticated palette from: - Deep brand green. - Agricultural
+green. - Fresh leaf green. - Muted botanical green. - Sage. - Warm
+ivory. - Natural cream. - Earth-inspired neutral shades. - Deep
+charcoal-green.
+
+Use colour with hierarchy and purpose.
+
+Do not guess the brand colours when the actual logo is available.
+
+Create reusable tokens for: - Colour. - Typography. - Spacing. -
+Layout. - Borders. - Shadows. - Elevation. - Animation. - Responsive
+behaviour.
+
+Typography
+
+Use a refined typography system.
+
+Combine expressive editorial typography with highly readable interface
+typography.
+
+Headings should have personality. Prices, order information, analytics
+and controls must remain exceptionally legible.
+
+Composition
+
+Do not place everything inside a card.
+
+Use: - Editorial grids. - Asymmetric compositions. - Layered
+photography. - Intentional whitespace. - Clear visual hierarchy. -
+Refined separators. - Subtle depth. - Beautiful image crops. - Strong
+content rhythm.
+
+The interface must feel expensive without being visually noisy.
+
+------------------------------------------------------------------------
+
+PART III — THE SIGNATURE EXPERIENCE
+
+4. Create a memorable loading and entrance sequence
+
+The loading experience is a major brand moment.
+
+Create a beautiful Triple F signature animation.
+
+It should use: - Actual Triple F logo. - Sophisticated logo reveal. -
+Botanical silhouettes. - Subtle leaf movement. - Natural light and
+depth. - Elegant typography. - Restrained animation. - Beautiful
+transition into the website.
+
+Brand language:
+
+TRIPLE F PERMACULTURE
+FRESH FROM THE FARM
+Naturally grown. Thoughtfully delivered.
+
+The loading animation must be distinctive enough to be remembered.
+
+Use SVG, CSS and lightweight animation techniques where possible.
+
+Never fake loading progress or deliberately delay access to the website.
+
+Respect reduced-motion settings and optimise for ordinary Android
+phones.
+
+5. Build a coherent motion language
+
+Motion should make the platform feel alive.
+
+Design purposeful transitions for: - Page navigation. - Hero sections. -
+Product photography. - Product cards. - Add-to-basket interactions. -
+Basket drawer. - Checkout progression. - Notifications. - Admin
+navigation. - Charts. - Data updates. - Modals. - Empty states. -
+Loading states.
+
+Use refined easing, controlled durations, subtle depth and consistent
+timing.
+
+No random bouncing, excessive particles, distracting motion or
+performance-heavy effects.
+
+Animations must not interfere with shopping or administrative tasks.
+
+------------------------------------------------------------------------
+
+PART IV — THE CUSTOMER EXPERIENCE
+
+6. Create a world-class agricultural storefront
+
+The storefront must make customers want to explore and buy.
+
+Homepage
+
+Design an editorial-quality homepage with: 1. A visually powerful hero
+section. 2. A compelling brand introduction. 3. Featured fresh produce.
+4. Seasonal selections. 5. Best-selling products when actual sales data
+exists. 6. Product categories. 7. Farm-to-customer storytelling. 8.
+Delivery information. 9. Carefully selected promotional sections. 10.
+Clear calls to action.
+
+Use real product photography from the project.
+
+Do not invent farm locations, farming methods, availability or quality
+certifications.
+
+Product catalogue
+
+Build a beautiful, practical catalogue.
+
+Include: - Category navigation. - Search. - Filters. - Sorting. -
+Availability indicators. - Product imagery. - Clear prices. - Product
+descriptions. - Responsive product grids. - Smooth add-to-basket
+interactions.
+
+Product details
+
+Make each product page commercially persuasive.
+
+Include: - Large product imagery. - Product name. - Price. -
+Description. - Availability. - Quantity selector. - Add-to-basket
+control. - Related products. - Relevant complementary products.
+
+Basket and checkout
+
+The basket must be persistent and accessible.
+
+Preserve the existing floating mobile basket functionality.
+
+It must display: - Item count. - Basket subtotal. - Easy access to the
+basket. - Immediate state updates.
+
+Checkout must be straightforward and trustworthy.
+
+Support: - Delivery. - Pickup. - Customer details. - Order summary. -
+Validation. - Order confirmation.
+
+FREE DELIVERY — NON-NEGOTIABLE
+
+Delivery costs MWK 0.
+
+No minimum spend.
+
+No delivery-zone fees.
+
+The backend must enforce this rule.
+
+Preserve service-area restrictions, delivery scheduling and pickup
+functionality.
+
+Historical orders must retain their original recorded charges.
+
+The admin must not be able to accidentally introduce delivery charges
+into new orders.
+
+------------------------------------------------------------------------
+
+PART V — THE BUSINESS COMMAND CENTRE
+
+7. Make administration part of the actual website
+
+Do not build a separate admin website.
+
+Build an integrated, protected administrative environment inside the
+existing platform.
+
+Use a visually distinct but related management interface.
+
+It should feel like a sophisticated executive workspace, not a generic
+template.
+
+The management experience should provide both: - Immediate operational
+control. - Deeper business intelligence.
+
+Do not overwhelm management with meaningless numbers.
+
+Every statistic should answer a business question.
+
+8. Expand the executive overview substantially
+
+Create a high-value executive overview with intelligently organised
+statistics.
+
+Sales and revenue
+
+-   Total revenue.
+-   Revenue today, this week, this month and year to date.
+-   Revenue by product and category.
+-   Average order value.
+-   Revenue growth and decline.
+-   Revenue contribution.
+-   Sales trends.
+-   Sales by day of week.
+-   Sales by hour where timestamps permit.
+-   Period comparisons.
+
+Orders and fulfilment
+
+-   Total orders.
+-   New, pending, confirmed and processing orders.
+-   Ready-for-pickup orders.
+-   Out-for-delivery orders.
+-   Completed and cancelled orders.
+-   Average fulfilment time.
+-   Order completion and cancellation rates.
+-   Delivery versus pickup.
+-   Outstanding orders.
+-   Orders requiring attention.
+
+Customer intelligence
+
+-   Total registered customers.
+-   New and returning customers.
+-   Repeat purchase rate.
+-   Average customer spend.
+-   Customer lifetime value when sufficient history exists.
+-   Most active customers.
+-   Purchase frequency.
+-   Customer retention.
+-   Dormant customer count.
+-   Customer segments.
+-   New versus returning customer revenue.
+
+Product performance
+
+-   Top-selling products.
+-   Highest-revenue products.
+-   Lowest-performing products.
+-   Most frequently purchased products.
+-   Product conversion where tracking supports it.
+-   Product revenue contribution.
+-   Category contribution.
+-   Products with declining or increasing demand.
+-   Product association.
+-   Frequently purchased combinations.
+
+Inventory intelligence
+
+Where actual stock records exist: - Current stock. - Low-stock
+products. - Out-of-stock products. - Stock movement. - Stock
+depletion. - Estimated stock coverage. - Reorder recommendations. -
+Inventory risk. - Stock value where unit costs exist. - Slow-moving
+inventory.
+
+Marketing intelligence
+
+Where tracking data exists: - Website visits. - Product views. - Basket
+additions. - Checkout starts. - Completed purchases. - Conversion
+rate. - Basket abandonment. - Product interest. - Returning visitors. -
+Campaign performance. - Customer acquisition sources.
+
+Do not fabricate website traffic or attribution data.
+
+If tracking does not exist, implement a lightweight first-party
+event-tracking system using the existing architecture, with appropriate
+privacy and consent considerations.
+
+Clearly distinguish newly collected metrics from historical data that
+was never recorded.
+
+Financial intelligence
+
+Where sufficient financial records exist: - Gross sales. - Discounts. -
+Refunds. - Recorded delivery charges on historical orders. - Revenue
+after recorded deductions. - Cost of goods sold. - Gross profit. - Gross
+margin. - Operating expenses if entered. - Net profit only when all
+relevant inputs exist.
+
+Do not label revenue as profit.
+
+Never invent unit costs, operating expenses or margins.
+
+------------------------------------------------------------------------
+
+PART VI — INTERACTIVE ANALYTICS
+
+9. Statistics must be explorable
+
+Do not make the admin dashboard a wall of static numbers.
+
+Every important metric should support meaningful interaction.
+
+Examples: - Click revenue to inspect revenue breakdown. - Click orders
+to view filtered orders. - Click a product to inspect its sales
+history. - Click returning customers to inspect the relevant segment. -
+Click low-stock alerts to view affected products. - Click a chart period
+to inspect underlying records.
+
+Build: - Date-range selectors. - Period comparisons. - Interactive
+charts. - Filterable tables. - Searchable records. - Drill-down views. -
+Exportable reports where practical. - Clear empty states. - Explanations
+of metric definitions.
+
+Charts must be based on actual records.
+
+Make the dashboard useful on mobile and desktop.
+
+------------------------------------------------------------------------
+
+PART VII — INTELLIGENCE ENGINE
+
+10. Build an actual business intelligence system
+
+Implement useful insights rather than decorative statistics.
+
+Product performance engine
+
+Score products using sales volume, revenue, purchase frequency, recent
+performance and historical comparison. Explain the scoring methodology.
+
+Customer segmentation
+
+Implement RFM: - Recency. - Frequency. - Monetary value.
+
+Possible segments: - New customers. - Loyal customers. - High-value
+customers. - Potential loyalists. - At-risk customers. - Dormant
+customers.
+
+Define thresholds transparently and allow recalculation.
+
+Market basket analysis
+
+Implement: - Support. - Confidence. - Lift. - Product association. -
+Frequently purchased combinations.
+
+Use this to recommend complementary products.
+
+Demand forecasting
+
+Use historical sales where sufficient records exist. Consider moving
+averages, exponential smoothing, trend, seasonality when supported, and
+forecast uncertainty.
+
+Inventory forecasting
+
+Where stock and sales history exist, estimate depletion, stock coverage,
+replenishment needs and potential shortages.
+
+Anomaly detection
+
+Identify unusual sales spikes, revenue drops, product changes, order
+cancellations and operational irregularities.
+
+Recommendation engine
+
+Build recommendations for customers, complementary products, repeat
+purchases and product placement.
+
+Business opportunity engine
+
+Translate analytics into actionable insights.
+
+Each insight must show: 1. What happened. 2. What evidence supports it.
+3. Why it matters. 4. What management could do next.
+
+Use actual data, not invented examples presented as real results.
+
+If data is insufficient, state that clearly.
+
+------------------------------------------------------------------------
+
+PART VIII — ADMINISTRATIVE OPERATIONS
+
+11. Build complete management functionality
+
+The command centre must not just display statistics.
+
+Order operations
+
+-   View, search and filter orders.
+-   Inspect order details.
+-   Update order status.
+-   Track fulfilment.
+-   Distinguish delivery from pickup.
+-   Review customer information.
+-   Inspect historical orders.
+
+Product operations
+
+-   Add and edit products.
+-   Update prices and descriptions.
+-   Manage categories.
+-   Upload and manage images.
+-   Control availability.
+-   Feature products.
+
+Inventory operations
+
+-   Update stock where the existing model supports it.
+-   Record stock movements.
+-   Identify shortages.
+-   Track inventory changes.
+-   Generate reorder recommendations when inputs permit.
+
+Customer operations
+
+-   View customer records.
+-   Inspect purchase history.
+-   Identify repeat customers.
+-   Segment customers.
+-   Search and filter customers.
+
+Marketing operations
+
+-   Manage featured products.
+-   Manage promotional content.
+-   Identify customer opportunities.
+-   Review available campaign analytics.
+
+Administration and security
+
+-   Preserve existing authentication.
+-   Preserve role-based permissions.
+-   Secure protected routes.
+-   Validate privileged operations on the backend.
+-   Protect sensitive customer data.
+-   Log significant administrative changes where practical.
+
+All functions must be connected to the actual backend. A beautiful
+button that does nothing is unacceptable.
+
+------------------------------------------------------------------------
+
+PART IX — TECHNICAL ARCHITECTURE
+
+12. Preserve the existing system
+
+The existing application uses: - Express backend. - JSON-file
+persistence through data/store.json. - Existing application
+authentication and permissions. - Existing frontend and API
+architecture.
+
+Do not migrate to Firebase, Firestore, MongoDB, Supabase or another
+database.
+
+Do not create a second source of truth.
+
+Do not destroy existing functionality.
+
+Improve JSON persistence through: - Schema validation. - Atomic
+writes. - Protection against simultaneous writes. - Backup and
+recovery. - Error handling. - Data integrity checks. - Safe
+initialisation. - Legacy-data compatibility.
+
+Preserve existing products, customers, orders and settings.
+
+Keep the application maintainable.
+
+Avoid unnecessary dependencies and paid APIs.
+
+------------------------------------------------------------------------
+
+PART X — PERFORMANCE AND ENGINEERING QUALITY
+
+13. Performance is part of the design
+
+The platform must perform well on ordinary Android phones and slower
+connections.
+
+Implement: - Responsive image delivery. - Image compression. - Lazy
+loading. - Efficient rendering. - Sensible code splitting where
+appropriate. - Smooth transitions. - Optimised API requests. - Caching
+where safe. - Accessible controls. - Loading and error states. -
+Reduced-motion support. - Mobile navigation. - Stable layouts.
+
+Avoid heavy animations, unnecessary libraries, large assets loaded
+immediately, duplicate API calls, unbounded data queries, excessive
+re-rendering and artificial delays.
+
+------------------------------------------------------------------------
+
+PART XI — PRESENTATION 2
+
+14. Build the experience to sell the investment
+
+Presentation 2 must be a convincing demonstration of the completed
+platform.
+
+The objective is to show how Triple F can operate more intelligently and
+serve customers more effectively.
+
+Create a polished demonstration journey:
+
+1.  Start with the original Triple F landing-page experience.
+2.  Enter the enhanced digital storefront.
+3.  Explore the visual identity and loading experience.
+4.  Browse products.
+5.  Add products to the basket.
+6.  Demonstrate the free delivery experience.
+7.  Show the checkout journey.
+8.  Enter the protected administration area.
+9.  Explore executive statistics.
+10. Inspect sales and order analytics.
+11. Demonstrate product and customer intelligence.
+12. Show operational management.
+13. Demonstrate how insights can inform decisions.
+
+Make the transition between customer and administrative experiences
+seamless.
+
+Do not use fake live business statistics to impress the founder.
+
+If the application has no historical orders, use a clearly labelled
+demonstration dataset isolated from real production records, or
+demonstrate the analytics using transparent sample data.
+
+Never mix demonstration records with actual business records.
+
+The founder must be able to distinguish a working feature from an
+illustrative demonstration.
+
+------------------------------------------------------------------------
+
+PART XII — EXECUTION AND QUALITY CONTROL
+
+15. Work autonomously and iteratively
+
+Do not stop at an audit. Do not merely write a roadmap.
+
+Inspect, design, implement, run, inspect again and refine.
+
+Work in manageable phases: 1. Existing architecture and data audit. 2.
+Business logic and free delivery. 3. Design system. 4. Loading
+experience and animation system. 5. Customer storefront. 6. Basket and
+checkout. 7. Integrated administration. 8. Advanced statistics. 9.
+Intelligence algorithms. 10. Data reliability. 11. Performance
+optimisation. 12. Final testing and presentation.
+
+After each major phase: - Inspect modified files. - Test affected
+functionality. - Check existing functionality for regressions. - Correct
+visual and technical problems. - Record completed work.
+
+Do not repeatedly restart or replace work already completed.
+
+If the context limit approaches, create a precise continuation
+checkpoint and resume from it.
+
+16. Acceptance tests
+
+Verify: - Application startup. - Existing authentication. - Admin
+permissions. - Customer access restrictions. - Product catalogue. -
+Product management. - Basket state. - Free delivery calculation. -
+Pickup. - Checkout. - Order persistence. - Historical order
+preservation. - Admin statistics. - Interactive charts. - Analytics
+calculations. - Empty-data states. - JSON write reliability. - Mobile
+responsiveness. - Loading experience. - Image loading. - Performance. -
+No critical browser or server errors.
+
+Only report tests that were actually executed.
+
+If an operation cannot be verified, identify the blocker.
+
+17. Final handover
+
+Deliver: - Complete updated application. - Architectural audit. -
+Feature implementation report. - Files modified. - Statistics and
+calculations implemented. - Intelligence algorithms and their data
+requirements. - Test results. - Build results. - Remaining
+limitations. - Launch instructions. - Screenshots of the actual finished
+application.
+
+Do not report imaginary achievements.
+
+------------------------------------------------------------------------
+
+FINAL CREATIVE AND ENGINEERING STANDARD
+
+I do not want a generic green agricultural website.
+
+I do not want a generic SaaS dashboard.
+
+I do not want decorative statistics.
+
+I do not want a disconnected prototype.
+
+I want a complete, premium, integrated digital business platform.
+
+The customer experience must be beautiful enough to build trust and
+encourage purchases.
+
+The management experience must be powerful enough to make daily business
+decisions easier.
+
+The intelligence system must extract value from actual business data.
+
+The engineering must be reliable enough to operate a real business.
+
+The design must feel intentional, refined, distinctive and unmistakably
+Triple F.
+
+Make Presentation 2 the version that demonstrates why investing in this
+platform makes commercial sense.
+
+Begin by inspecting the actual project, then execute. Do not wait for
+another instruction to begin.
